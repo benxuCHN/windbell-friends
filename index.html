@@ -2041,6 +2041,51 @@ THE SOFTWARE.
 .plGrid .plPet .plLine{gap:2px}
 .hvScreen .xpSpecial{top:max(21%,100px)}
 .hvScreen .hvNotice{z-index:9}
+.gsShelf{left:auto;right:4%;bottom:calc(5% + 73px);max-width:46%;background:#fff7e5fa;color:#644425;padding:9px 13px;z-index:1}
+.gsWays{display:flex;justify-content:center}
+.gsStreet{margin:0 auto 7px;background:#fff9eaf5;border-radius:28px;color:#305747;box-shadow:0 3px 12px #211c1e30;padding:11px 17px;font-size:14px;font-weight:600}
+.gsKicker,.gsSection{font-size:16px;font-weight:600;line-height:1.5;overflow-wrap:anywhere;padding-right:24px}
+.gsSection{margin:12px 0 2px}
+.gsCard{margin-top:13px;padding:14px 18px 16px;border-radius:22px;background:linear-gradient(140deg,#f9e8c7,#f9f1d9 53%,#e6eddb);border:1px solid #e9dbb8;text-align:center}
+.gsIcon{position:relative;width:70px;height:68px;flex-shrink:0;margin:0 auto 3px;transform:rotate(12deg)}
+.gsStem,.gsPetal,.gsCenter{position:absolute}
+.gsStem{height:41px;width:4px;top:25px;left:33px;background:#658857;border-radius:5px}
+.gsStem:before,.gsStem:after{content:"";position:absolute;width:19px;height:10px;left:0;top:18px;transform:rotate(-28deg);border-radius:90% 10%;background:#88a768}
+.gsStem:after{left:-16px;top:24px;transform:scaleX(-1) rotate(-17deg)}
+.gsPetal,.gsCenter{width:19px;height:19px;border-radius:50%;top:16px;left:25px}
+.gsPetal{background:#fffdf2;color:#fffdf2;box-shadow:0 -14px,12px -7px,12px 7px,0 14px,-12px 7px,-12px -7px}
+.gsCenter{background:#f2ad32;box-shadow:inset 0 -3px 0 #c97e2e55}
+.gspink .gsPetal{background:#ff9a9b;color:#ff9a9b}
+.gsleaf .gsPetal{width:32px;height:50px;border-radius:100% 0;transform:rotate(-18deg);background:#eea038;top:4px;left:19px;box-shadow:inset -8px -9px #dc7a35}
+.gsleaf .gsCenter{height:51px;width:3px;top:13px;left:31px;transform:rotate(18deg);background:#976238;border-radius:4px}
+.gsleaf .gsStem{display:none}
+.gsbell .gsPetal{width:42px;height:40px;top:19px;left:14px;background:#edb447;box-shadow:inset -5px -7px #d48a35}
+.gsbell .gsStem{background:#b45543;width:11px;height:11px;left:29px;top:10px}
+.gsbell .gsStem:before,.gsbell .gsStem:after{background:#bd5144;top:-1px;left:6px;border-radius:50%}
+.gsbell .gsStem:after{left:-15px}
+.gsbell .gsCenter{width:7px;height:15px;top:43px;left:31px;background:#82482e;box-shadow:none}
+.gsName{font-size:21px;font-weight:650;color:#34574b}
+.gsStamp{color:#78674d;font-size:12px;margin-top:4px}
+.gsCopy,.gsText{line-height:1.7;font-size:15px;text-align:left;color:#50493c;overflow-wrap:anywhere;margin-top:12px}
+.gsText{border-left:3px solid #b7cc9d;padding:0 6px 0 12px;margin:16px 0;color:#426555;font-size:14px}
+.gsPickup{font-size:14px;color:#285744;line-height:42px;text-align:center;border:1px solid #8f9f7c80;border-radius:26px;margin-top:12px}
+.gsReceive+.gsFollow{background:#e6eddc;color:#215346}
+.gsRow{display:flex;align-items:center;border-bottom:1px solid #ede4d1;font-size:15px}
+.gsRow .gsIcon{transform:scale(.63) rotate(10deg);margin:0 4px 0 -8px}
+.gsArrow{margin-left:auto;font-size:21px;padding-right:6px}
+.gsPrivate{text-align:center;margin:12px 0 0}
+.gsLine{text-align:center;font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.gsRow:active,.gsStreet:active,.gsPickup:active{opacity:.72}
+@media(max-height:660px){.gsCard{margin-top:9px;padding:8px 13px}.gsCopy,.gsText{font-size:13px;margin-top:8px}.gsText{margin-bottom:8px}.gsCard .gsIcon{transform:scale(.78) rotate(12deg);margin:-6px auto}.gsName{font-size:18px}.gsPrivate{margin:4px 0}}
+.hvScreen .hvMask.gsThanks{justify-content:flex-start}
+.gsThanks .hvBox{margin-top:19vh;padding:18px 18px 10px}
+.gsThanks .gsCard,.gsThanks .gsText,.gsThanks .gsSection,.gsThanks .gsRow,.gsThanks .gsPrivate,.gsThanks .gsMore{display:none}
+.gsThanks .gsSheet{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.gsThanks .gsKicker{width:100%;font-size:15px}
+.gsThanks .gsFollow,.gsThanks .hvLink{width:48%;margin:12px 0 0;font-size:14px;box-sizing:border-box;padding:8px 2px;min-height:42px;display:flex;align-items:center;justify-content:center}
+.gsThanks .gsFollow{background:#236756;color:#fff}
+.gsThanks .hvLink{background:#e7efdf;color:#285449;border-radius:26px}
+.hvRoom .gsShelf{white-space:nowrap}
 body{margin:0;background:radial-gradient(ellipse at 25% 10%,#426e58,#12352f 78%);min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;gap:9vw;overflow:hidden}
 .stage{height:100vh;height:100dvh;width:min(100vw,52vh);flex:none;box-shadow:0 0 70px #08272160;user-select:none;-webkit-user-select:none;touch-action:none}
 [hidden]{display:none!important}
@@ -2167,6 +2212,8 @@ body{overscroll-behavior:none}
 .stage .plStill{bottom:var(--edge)}
 
 .stage[data-with-pal] .hvNotice{top:max(32%,calc(var(--barTop) + 142px))}
+.gsShelf{bottom:calc(var(--edge) + 77px)}
+@media(max-height:620px),(max-width:365px){.gsShelf{bottom:calc(var(--edge) + 65px)}}
 </style><body><aside><div class="brand">风 铃 小 镇　/　网页试玩</div><h1>一起回家。</h1><p>走进私人小屋，给它起个小名，<br>也可以先试住，看看这里的生活。</p><i></i><p>在纪念堂留下一束花，<br>和它去风铃街走走。</p><p>这个入口支持单人体验。</p><footer>试玩请用测试资料。照片和信件保存在当前浏览器。</footer></aside><div data-class="stage {{layout}} {{hvStage}}">
  <img data-if="hv" hidden data-class="hvLand {{hvZoom}} {{gdShift}}" bindload="haLoaded" binderror="haError" data-src="{{hvImage}}" mode="scaleToFill">
  <canvas id="field" class="field"></canvas>
@@ -3783,7 +3830,7 @@ body{overscroll-behavior:none}
    <div class="hvHit hvWindow" data-tap="hvGo" data-id="hall" aria-label="窗外的纪念堂"></div>
    <div class="hvHit hvCabinet" data-tap="hvOld" aria-label="翻旧照片"></div>
    <div data-if="hvSeated" hidden class="hvHit hvPetArea" data-tap="hvActionTap" data-id="pet" aria-label="轻抚它"></div>
-   <div data-if="hvSeated" hidden class="hvHit hvBall" data-tap="hvActionTap" data-id="fetch" aria-label="滚个球"></div>
+   <div data-if="hvSeated" hidden class="hvHit hvBall" data-tap="hvActionTap" data-parcel="check" data-id="fetch" data-aria-label="{{gsFloorName}}"></div>
   </div>
   <div data-if="hvVisible" hidden>
    <div data-if="xOutdoor" hidden>
@@ -3836,6 +3883,10 @@ body{overscroll-behavior:none}
     <div class="xpSky" data-if="xWatching" hidden><div class="xpSoft" data-tap="xLaunch"><span data-text="dpRepeat"></span></div><div class="xpSoft" data-tap="xStop">继续散步　›</div></div>
     <div data-class="xpRoute {{xDim}}">
 
+     <div data-if="xCompanion" hidden class="gsWays">
+      <div data-if="gsBackDoor" hidden class="gsStreet" data-tap="gsBackHome">一起回小屋　›</div>
+      <div class="gsStreet" data-tap="gsHome" data-if="gsReturn" hidden>它想带点东西回家　›</div>
+     </div>
      <div class="xpJourney">
       <div class="xpTab" data-each="xSites" hidden data-tap="xSite" data-row-data-id="[[id]]"><div data-row-class="xpIcon xpI[[id]]"></div><span><span data-cell="caption"></span></span></div>
      </div>
@@ -3870,6 +3921,7 @@ body{overscroll-behavior:none}
     <div class="xpAsk" data-if="xInvitation" hidden><div class="xpSpeech"><span data-text="xSpeech"></span></div><div class="xpAnswers"><div class="xpLater" data-tap="xDecline">陪着就好</div><div class="xpYes" data-tap="xYes"><span data-text="xReply"></span></div></div></div>
     <div data-if="haShowRest" hidden><div data-if="hvSeated" hidden class="hvSmall haDone" data-style="top:{{below}}px" data-tap="haRest">歇一会儿</div><div data-if="hvSeated" hidden class="hvSmall spLike" data-style="top:{{below}}px" data-tap="spLikeness"><span data-text="spLike"></span>　›</div></div>
     <div data-if="bnEnvelope" hidden class="hvSmall bnEnvelope" data-id="wall" data-tap="bnFamily">家书　›</div>
+    <div data-if="hvSeated" hidden><div data-if="gsRoom" hidden class="hvSmall gsShelf" data-tap="gsOpen"><div data-if="gsOffering" hidden class="plDot"></div><span><span data-text="gsLabel"></span></span>　›</div></div>
     <div data-if="bnAccess" hidden class="hvSmall bnAccess" data-tap="bnObjects"><span><span data-text="bnObjectName"></span></span>　›</div>
     <div data-if="hvSeated" hidden><div data-if="bnPlaced" hidden class="bnTouch" catchtouchmove="bnStroke" data-tap="bnPlay" aria-label="陪它玩旧物"></div></div>
     <div data-if="bnOnWall" hidden class="bnWall" data-tap="bnWall" aria-label="翻看窗边的旧照片"></div>
@@ -3895,6 +3947,13 @@ body{overscroll-behavior:none}
    <div data-if="hvBridge" hidden class="hvDock">
     <div class="hvWide" data-tap="hvCross" data-id="lake"><img class="sm" src="data:image/png;base64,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">去湖边</div>
     <div class="hvWide hvDeep" data-tap="hvCross" data-id="field"><img class="sm" src="data:image/png;base64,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">草坪玩球</div>
+   </div>
+  </div>
+  <div data-if="gsWalking" hidden class="plMovie">
+   <div class="plReel" data-style="top:{{top}}px"><span data-text="gsWhere"></span></div>
+   <div class="plStill">
+    <div class="gsLine"><span data-text="gsStep"></span></div>
+    <div class="plGrid"><div class="hvBtn hvAlt gsHome" data-tap="gsBackHome"><span data-text="gsBack"></span></div><div class="hvBtn gsGo" data-tap="gsNextStep"><span data-text="gsNext"></span></div></div>
    </div>
   </div>
   <div data-if="plShowing" hidden class="plMovie">
@@ -4109,6 +4168,27 @@ body{overscroll-behavior:none}
      </div>
      <div class="hvText hvDanger" data-if="tlReason" hidden><span data-text="tlReason"></span></div>
     </div>
+    <div data-if="hvParcel" hidden class="gsSheet">
+     <div class="gsKicker"><span data-text="gsBy"></span></div>
+     <div class="gsCard">
+      <div data-class="{{gsIcon}}"><div class="gsStem"></div><div class="gsPetal"></div><div class="gsCenter"></div></div>
+      <div class="gsName"><span data-text="gsTitle"></span></div>
+      <div class="gsStamp"><span data-text="gsDate"></span></div>
+      <div class="gsCopy"><span data-text="gsLine"></span></div>
+     </div>
+     <div class="gsText"><span data-text="gsStory"></span></div>
+     <div data-if="gsPending" hidden class="hvBtn gsReceive" data-tap="gsKeep">谢谢你，我收下了</div>
+     <div class="hvBtn gsFollow" data-tap="gsFollow"><span><span data-text="gsInvite"></span></span>　›</div>
+     <div class="hvLink" data-if="gsPending" hidden data-tap="gsLater">先放在窗边，陪它坐坐</div>
+     <div class="hvLink" data-if="gsSaved" hidden data-tap="hvClose">回去陪它</div>
+     <div data-if="gsOthers" hidden class="gsSection">窗边的小匣</div>
+     <div class="gsRow" data-each="gsCards" hidden data-row-data-id="[[id]]" data-tap="gsOpen">
+      <div data-row-class="[[style]]"><div class="gsStem"></div><div class="gsPetal"></div><div class="gsCenter"></div></div>
+      <div><div><span data-cell="caption"></span></div><div class="gsStamp"><span data-cell="stamp"></span></div></div><div class="gsArrow">›</div>
+     </div>
+     <div data-if="gsMore" hidden class="hvLink gsMore" data-tap="gsExpand">看看更早的</div>
+     <div class="gsStamp gsPrivate">风铃街虚拟玩伴 · 只留在本机</div>
+    </div>
     <div data-if="hvPals" hidden class="plJournal">
      <div class="hvTitle"><span data-text="plHeader"></span></div>
      <div class="plLine"><span>风铃街 · 虚拟玩伴　/　仅自己可见</span><div class="plFilter" data-if="plTabs" hidden data-tap="plFilter"><span data-text="plTab"></span></div></div>
@@ -4116,6 +4196,7 @@ body{overscroll-behavior:none}
       <div class="plLine"><span><span data-text="plDate"></span></span><div data-if="plHas" hidden class="plSave" data-tap="plStar"><span data-text="plMark"></span></div></div>
       <div class="plName"><span data-text="plTitle"></span></div>
       <div class="plBody"><span data-text="plStory"></span></div>
+      <div data-if="gsInBook" hidden class="gsPickup" data-tap="gsHome">它带了件小东西，回屋看看　›</div>
       <div class="hvBtn plWatch" data-tap="plGo" data-id="watch"><span><span data-text="plAction"></span></span>　›</div>
      </div>
      <div class="plCaption"><span data-text="plFoot"></span></div>
@@ -5623,7 +5704,7 @@ function launch(){
   })
  }
  for(const [key,prop] of [['if','hidden'],['text','textContent']])for(const e of all('[data-'+key+']'))add(e.dataset[key],x=>e[prop]=key==='if'?!x:(x==null?'':x))
- for(const attr of ['value','style','class','src','maxlength','placeholder','data-id'])for(const e of all('[data-'+attr+']')){
+ for(const attr of ['value','style','class','src','maxlength','placeholder','aria-label','data-id'])for(const e of all('[data-'+attr+']')){
   const str=e.getAttribute('data-'+attr),update=()=>{
    const value=str.replace(/{{(\w+)}}/g,(_,k)=>d[k]??'')
    if(attr==='value'){if(e.value!==value)e.value=value}
@@ -5841,8 +5922,56 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   }
   bake(g)
  }
+ let parcel=null,placedAt=0,unwrapped=-99
+ function deliver(type){
+  if(parcel){
+   unwrapped=time;stage.remove(parcel)
+   parcel.children.forEach(o=>o.geometry.dispose())
+   parcel=null
+  }
+  if(!type||mode!=='room')return
+  const g=parcel=group(stage)
+  placedAt=time;throwAt=-99;goal=1;pause=0;nest=-99;nextLife=time+10
+  if(type==='bell'){
+   ring(g,0x885533,0,.102,0,.038,.012)
+   oval(g,0xf5aa37,0,0,0,.195,.167,.176)
+   ring(g,0xffdc84,0,-.022,0,.094,.012,PI/2)
+   oval(g,0x8c4b25,0,-.051,.073,.025,.043,.014)
+   for(const sign of [-1,1])oval(g,0xb54d43,.064*sign,.082,0,.148,.065,.051,0,0,.45*sign)
+  }else{
+   beam(g,0x577c3c,-.132,-.078,.01,.046,.052,0,.017)
+   if(type==='leaf'){
+    for(let i=-1;i<=1;i++)oval(g,i?0xe98c24:0xffbb36,.043+.063*i,.037-.016*Math.abs(i),0,.113,.23,.05,0,0,-.71*i-.36)
+    beam(g,0xffec91,-.053,-.06,.029,.092,.126,.029,.013)
+   }else{
+    oval(g,0x70a747,-.089,.014,0,.138,.054,.03,0,0,-.73)
+    if(type==='bloom')daisy(g,.049,.061,0,.122)
+    else{
+     for(let j=0;j<7;j++)oval(g,0xff92a3,.049+.067*sin(j*.898),.061+.067*cos(j*.898),0,.096,.106,.052)
+     oval(g,0xffd464,.049,.061,.025,.086,.086,.05)
+    }
+   }
+  }
+  bake(g)
+ }
+ function carry(){
+  if(!parcel)return
+  parcel.visible=mode==='room'&&!travel&&stand<.05&&time-throwAt>4
+  if(!parcel.visible)return
+  const age=time-placedAt,k=ease(age,1.14,1.84),bow=ease(age,.7,1.25)*(1-ease(age,1.61,2.21))
+  ball.visible=bs.visible=false
+  if(k<1){
+   dog.head.rotation.x+=.48*bow
+   dog.root.updateMatrixWorld(true)
+   v.set(.014,-.112,dog.cat?.344:.409)
+   dog.head.localToWorld(v)
+  }
+  if(k>=1)parcel.position.set(.054,.108,.969)
+  else parcel.position.set(mix(v.x,.054,k),mix(v.y,.108,k),mix(v.z,.969,k))
+  parcel.rotation.set(-.48*k,0,-.26+.15*sin(age*6)*(1-k))
+ }
  function enter(where){
-  routine=null;nextLife=Infinity;stroke=0;nest=-99;nearby=0;idleAt=Infinity
+  unwrapped=-99;routine=null;nextLife=Infinity;stroke=0;nest=-99;nearby=0;idleAt=Infinity
   invite=null;special="";pause=0;listen=false
   exit()
   travel=false;stand=0;rx=tx=-.304;rz=tz=turn=0;mode=where;time=rest=focus=dist=0;opening=1
@@ -5859,7 +5988,7 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   if(!borrowed.length)return
   for(const [o,parent,vis,scale] of borrowed){parent.add(o);o.visible=vis;o.scale.copy(scale)}
   if(special==="paw")dog.legs[1].rotation.z=0
-  configure(null);borrowed=[];done=null
+  deliver(null);configure(null);borrowed=[];done=null
   gestures.reset();models.photo(hero,false);hero.folded.visible=true
   hero.lower.rotation.set(-.159,-.195,.128,'ZXY')
   dog.body.scale.setScalar(1);dog.body.position.set(0,0,0)
@@ -5873,6 +6002,7 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   renderer.setClearColor(0x84dafa,1)
  }
  function action(id,cb){
+  if(id==='parcel'){deliver(cb);return}
   if(id==='routine'){routine=cb;nextLife=time+1.32;idleAt=Infinity;return}
   if(id==='idle'){invite=cb;askAt=time+(routine&&routine.slow?9.1:7.6);return}
   if(id!=='object')nextLife=time+14
@@ -5889,7 +6019,7 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   if(id==='spot'&&travel){tx=clamp((cb.x-.5)*1.74,-.51,.48);tz=clamp((cb.y-.747)*12,-.79,1.0)}
   if(id==='seat'){travel=false;goal=1;tx=-.304;tz=0}
   if(id==='pet'){pat=time;goal=1;throwAt=-99}
-  if(id==='fetch'){goal=0;throwAt=time}
+  if(id==='fetch'){unwrapped=-99;goal=0;throwAt=time}
   if(id==='nap'||id==='come'){goal=1;throwAt=-99}
   if(id==='near')focus=1-focus
   if(id==='cross'&&!done){walkAt=time;done=cb}
@@ -6027,6 +6157,8 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
    if(special&&time-specialAt>3.73){dog.legs[1].rotation.z=0;special=''}
    touch(ease(rest,.41,.87)*(1-visit),wave)
   }
+  carry()
+  if(!bridge&&time-unwrapped<3.6)ball.visible=bs.visible=false
   const nap=!bridge&&!special&&lay>.83&&stroking<.14
   const blink=nap||special==='blink'&&time-specialAt>.76&&time-specialAt<2.3||Math.abs(t%4.58-2.63)<.091
   dog.sleepEyes.visible=blink;dog.eyes.visible=!blink;dog.eyes.scale.y=1
@@ -20595,7 +20727,7 @@ module.exports={
   this.haGift=null;this.hvClose()
   this.haThrough('hall',()=>{this.hvShow('hall');this.hvHint('放在了相框旁，也收进了回忆册')})
  },
- haSkip(){this.haGift=null;this.hvClose();this.hvRefresh()},
+ haSkip(){this.haGift=null;this.hvClose();this.hvRefresh();if(this.gsWelcome)this.gsWelcome()},
  haSee(){
   const r=lastWalk(this.mem)
   if(!r)return
@@ -20767,9 +20899,9 @@ module.exports={
   const why=prior(m),n=nature.settings(m)
   const mode=why&&h.lastRest===h.visitDay?0:why&&h.visitAction==='fetch'?1:why&&h.visitAction==='pet'?0:n.type
   const line=first?(n.cue?'「'+n.cue+'」':m.name+'，欢迎回家'):another?(why||(n.cue?'「'+n.cue+'」':m.name+'，又见面了')):''
-  if(line)this.hvHint(line)
+  if(line&&!this.data.gsOffering)this.hvHint(line)
   if(first||another){
-   this.game.hearthAct(mode===1?'fetch':mode===2?'listen':mode===3?'wait':'pet')
+   if(!this.data.gsOffering)this.game.hearthAct(mode===1?'fetch':mode===2?'listen':mode===3?'wait':'pet')
    if(another&&!this.commit({haven:{...h,visitDay:day,visitAction:'meet'}}))this.hvHint('这次见面未保存，请检查存储空间')
   }
  },
@@ -21343,6 +21475,9 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,ico,chunk,un
    if(c.film){
     for(const a of [hero,friend,c.buddy==='cat'?pal:kitten])a.root.visible=a.shadow.visible=false
    }
+   if(leading){
+    for(const a of [friend,c.buddy==='cat'?pal:kitten])a.root.visible=a.shadow.visible=false
+   }
    stroll=!!c.party
   }
   const row=c.markers||[]
@@ -21482,6 +21617,13 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,ico,chunk,un
   camera.rotation.x=-.198+.005*focus
  }
  function steer(id,data){
+  if(id==='leadStart'&&town){
+   leading={start:now,buddy:data};update(config)
+   playBall.visible=butterfly.visible=false
+   return
+  }
+  if(id==='leadGo'&&leading){leading.go=now;leading.done=data;return}
+  if(id==='leadEnd'){leading=null;update(config);return}
   if(id==='online'&&town)return connect(data)
   if(id==='sample')return data({x:pos.x,z:pos.z})
   if(id==='salute'){waved=now;return}
@@ -21559,8 +21701,37 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,ico,chunk,un
   camera.rotation.x=-.314;camera.updateMatrixWorld(true)
   wind.rotation.z=t*.4;contacts();renderer.render(scene,camera)
  }
+ // An invitation waits for a tap before crossing the street. No timers run in the background.
+ let leading=null
+ function guide(dt,aspect){
+  const l=leading,cat=l.buddy==='cat',mate=cat?kitten:pal
+  const t=now-l.start,moving=l.go!=null,age=moving?now-l.go:0
+  const ease=x=>{const k=clamp(x,0,1);return k*k*(3-2*k)}
+  const u=ease(age/3.55),ahead=ease(age/2.6),welcome=ease((age-1.7)/1.64)
+  const z=1.58-(cat?4.08:3.08)*u,side=cat?-1:1
+  const petZ=1.53-(cat?4.08:3.08)*ahead-1.15*ease(t/.98)*(1-ahead)
+  const targetX=side*(.43+.17*sin(u*PI))
+  walk(hero,-(.46+.29*welcome)*side,z-.42*welcome,3.62,dt,moving?side*1.12:side*2.5)
+  hero.head.rotation.x=.17
+  walk(dog,targetX*(1-u)-side*.15*u,petZ+.18*welcome,4.15,dt,moving?side*.99:-side*.5)
+  dog.head.rotation.z=.13*sin(t*2.8)
+  dog.head.rotation.x=moving?-.03:-.21
+  dog.tail.rotation.y=(dog.cat?.35:.68)*sin(t*(dog.cat?2.4:7))
+  walk(mate,side*(1.19-.33*welcome),(cat?-3.6:-2.58)+1.14*welcome,2.6,dt,-side*.92)
+  mate.head.rotation.z=.13*cos(t*2.5)
+  mate.tail.rotation.y=.44*sin(t*(cat?2:6))
+  camera.aspect=aspect;camera.fov=clamp(48*.502/aspect,45,55);camera.updateProjectionMatrix()
+  camera.position.set(.07*side,2.18+.14*welcome,z+5.6+.63*welcome)
+  camera.rotation.x=-.235;camera.updateMatrixWorld(true)
+  wind.rotation.z=now*.39;contacts();renderer.render(scene,camera)
+  if(u===1&&l.done){
+   pos.z=aim.z=z;pos.x=aim.x=0
+   const cb=l.done;l.done=null;cb()
+  }
+ }
  function draw(delta,aspect){
   const dt=clamp(delta,.001,.067);now+=dt
+  if(town&&leading&&!online)return guide(dt,aspect)
   if(town&&config.film&&!online)return showPair(dt,aspect)
   const t=now,age=now-start,beat=Math.max(0,1-age/3.6)
   if(move.x||move.z){aim.x=clamp(pos.x+move.x*2,-1.05,1.05);aim.z=clamp(pos.z+move.z*2,-6.91,2.3)}
@@ -21990,7 +22161,7 @@ module.exports={
    if(!r.token)return status(this,r.error||'暂时进不去，请稍后再试')
    this.tlLastPage=null;this.setData({tlAfter:false})
    this.tlPos={x:0,z:1.58};this.game.hearthAct('sample',v=>{this.tlPos=v});this.tlSerial=0;this.tlFail=0
-   this.xPartner=false;this.setData({xCompanion:false,dpPath:''});this.hvClose()
+   this.xPartner=false;this.setData({gsBackDoor:false,gsReturn:false,xCompanion:false,dpPath:''});this.hvClose()
    apply(this,r);schedule(this,100)
    if(r.code)room(this)
   }catch(_){if(this.tlEpoch===epoch&&this.hvSeq===page)status(this,'暂时连不上，请稍后再试')}
@@ -22369,7 +22540,7 @@ const methods={
   if(quiet)return
   this.game.hearthAct('idle',()=>{
    const d=this.data
-   if(!d.hv||!d.hvRoom||!d.hvSeated||d.hvHidden||d.hvSheet||d.haCarry||this.gone||this.hidden||this.haRoute||d.hvMoving)return false
+   if(!d.hv||!d.hvRoom||!d.hvSeated||d.hvHidden||d.hvSheet||d.haCarry||d.gsOffering||this.gone||this.hidden||this.haRoute||d.hvMoving)return false
    const {k,c,action}=scene(this)
    const choice=action==='nest'?k:action==='paw'||action==='bring'?'play':'touch'
    const n=d.hvKnown?d.hvName:'它',object=d.bnObjectName
@@ -22428,6 +22599,7 @@ function entry(j,who,date,kind,automatic){
  if(keepGreeting&&j.rows.some(x=>x.id===r.id))return
  const all=[r,...j.rows.filter(x=>x.id!==r.id)]
  j.rows=all.filter((item,i)=>i<24||(j.keeps||[]).includes(item.id))
+ if((automatic||kind==='play')&&!j.pending&&!(j.box||[]).some(g=>g.date===date))j.pending=require('./sharing.js').make(r)
  if(automatic)j.unread=id
 }
 function visit(m,now){
@@ -22499,6 +22671,7 @@ const methods={
   const now=Date.now(),j=visit(this.mem,now)
   if(!j.paused&&(!j.at||now-j.at>=gap||now<j.at))write(this,{...j,at:now})
   this.plRefresh()
+  if(this.gsRefresh){this.gsRefresh();if(this.data.hvRoom)this.gsWelcome()}
  },
  plLeave(){
   if(!valid(this))return
@@ -22535,7 +22708,7 @@ const methods={
   const only=!!(this.data.hvPals&&this.data.plOnly&&saved.length)
   const rows=j.rows.filter(v=>(!r||v.id!==r.id)&&(!only||saved.includes(v.id))).map(v=>({id:v.id,caption:describe(this.mem,v).title,info:(saved.includes(v.id)?'★ ':'')+v.date.slice(5)+' · '+names[v.who]+(v.automatic?' · 模拟':'')}))
   this.hvPanel('pals')
-  this.setData({plOnly:only,plTab:only?'看全部':'珍藏 · '+saved.length,plTabs:!!saved.length,plCards:pals,plTitle:info.title,plStory:info.text,plDate:info.tag,plHeader:this.mem.name+'的玩伴',plList:rows,plOlder:!!rows.length,plId:r?r.id:'',plWho:who,plJoin:r&&(r.kind==='rest'||r.kind==='meet')?'陪它们走走':'我也来玩',plAction:r?'去看它们':'去认识'+names[who],plPhoto:'plPage pl'+who,plHas:!!r,plMark:star?'已珍藏 ★':'珍藏 ☆',plQuiet:j.paused?'开启街角小记':'暂停街角小记',plInfo:j.paused?'街角小记已暂停。你们一起玩的日子仍会记下来。':'离开约 15 分钟再回来，每天最多留一篇模拟小记。',plFoot:j.rows.length?nickname+'和'+this.mem.name+' · '+trait:'两位都是风铃街的小伙伴'})
+  this.setData({plOnly:only,plTab:only?'看全部':'珍藏 · '+saved.length,plTabs:!!saved.length,plCards:pals,plTitle:info.title,plStory:info.text,plDate:info.tag,plHeader:this.mem.name+'的玩伴',plList:rows,plOlder:!!rows.length,gsInBook:!!(r&&j.pending&&j.pending.id===r.id&&!j.paused&&j.later!==r.id),plId:r?r.id:'',plWho:who,plJoin:r&&(r.kind==='rest'||r.kind==='meet')?'陪它们走走':'我也来玩',plAction:r?'去看它们':'去认识'+names[who],plPhoto:'plPage pl'+who,plHas:!!r,plMark:star?'已珍藏 ★':'珍藏 ☆',plQuiet:j.paused?'开启街角小记':'暂停街角小记',plInfo:j.paused?'街角小记已暂停。你们一起玩的日子仍会记下来。':'离开约 15 分钟再回来，每天最多留一篇模拟小记。',plFoot:j.rows.length?nickname+'和'+this.mem.name+' · '+trait:'两位都是风铃街的小伙伴'})
  },
  plFilter(){
   const only=!this.data.plOnly,j=read(this.mem)
@@ -22591,6 +22764,153 @@ const methods={
 module.exports={badge,read,visit,preferred,entry,describe,methods}
 
 modules["playmates"]=module.exports})();
+(()=>{let module={exports:{}};
+// A present is a small local snapshot of a street story. No real visitor is implied.
+const journal=require('./playmates.js'),db=require('./diary.js')
+const key=e=>e.currentTarget.dataset.id
+const names={dog:'豆豆',cat:'团子'}
+const item={
+ bloom:{name:'一朵小雏菊',place:'花铺',line:'追着蝴蝶绕了一圈，花瓣还沾在身上。回到家，它把这朵小花推给了你。'},
+ leaf:{name:'一片金叶子',place:'街角',line:'红球滚过树下，带起了一片金黄的叶子。它没把球带回来，倒把这片叶子留给了你。'},
+ bell:{name:'一颗小铜铃',place:'风铃架',line:'两双耳朵一起听过的声音，它也想带一点回来，给你听。'},
+ pink:{name:'一朵粉色小花',place:'石板路',line:'它们在路边歇脚。起身的时候，它回过头，捡起了身边的一朵落花。'}
+}
+function make(r){
+ const type=r.kind==='rest'?'pink':r.kind==='ritual'||r.kind==='meet'?'bell':r.who==='cat'?'bloom':'leaf'
+ return {...r,type}
+}
+function state(m){
+ const j=(m.haven||{}).pals||{}
+ const box=Array.isArray(j.box)?j.box.filter(g=>g&&item[g.type]&&names[g.who]):[]
+ const source=(j.rows||[]).find(r=>r&&(r.automatic||r.kind==='play')&&names[r.who])
+ // Only a legacy story without a gift field gets a one-time migration.
+ const pending=j.pending===undefined&&source?make(source):j.pending
+ const present=pending&&item[pending.type]&&names[pending.who]&&!box.some(g=>g.date===pending.date)&&pending
+ return {box,present,j}
+}
+const active=p=>!!(p.mem&&p.mem.custom&&!p.demoMode&&!p.gone&&!p.readBlocked)
+const today=()=>db.date(new Date(Date.now()))
+function quiet(p){
+ const m=p.mem,h=m.haven||{}
+ return h.snooze===today()||m.companion&&m.companion.mode===2||m.habits&&m.habits.paused||h.pals&&h.pals.paused
+}
+function decorate(g){
+ const a=item[g.type]
+ return {id:g.id,caption:a.name,style:'gsIcon gs'+g.type,stamp:g.date.slice(5)+' · 和'+names[g.who]+'在'+a.place}
+}
+function show(p,g){
+ const {box,present}=state(p.mem)
+ const waiting=!!(present&&present.id===g.id)
+ const who=names[g.who],detail=journal.describe(p.mem,g),a=item[g.type]
+ p.hvPanel('parcel')
+ const cards=box.filter(x=>x.id!==g.id)
+ const other=present&&!waiting?[{...decorate(present),stamp:'它想送给你的'}]:[]
+ p.setData({gsId:g.id,gsPending:waiting,gsSaved:!waiting,gsIcon:decorate(g).style,
+  gsTitle:a.name,gsDate:detail.tag+' · 和'+who,gsLine:a.line,gsStory:detail.text,
+  gsBy:waiting?p.mem.name+'带给你的':'收在窗边的小匣里',
+  gsInvite:'跟它去找'+who,gsOthers:!!(other.length+cards.length),gsCards:other.concat(cards.slice(0,6).map(decorate)),
+  gsMore:cards.length>6})
+}
+function current(p){
+ const {box,present}=state(p.mem)
+ return [present,...box].find(x=>x&&x.id===p.data.gsId)
+}
+const methods={
+ gsRefresh(){
+  const d=this.data
+  if(!active(this))return this.setData({gsRoom:false,gsReturn:false,gsFloorName:'滚个球',gsOffering:false})
+  const {box,present,j}=state(this.mem)
+  const here=d.hv&&d.hvRoom&&!d.haCarry
+  const offer=!!(present&&!quiet(this)&&j.later!==present.id)
+  if(here&&this.gsShown&&!offer&&this.game){this.game.hearthAct('parcel',null);this.gsShown=''}
+  this.setData({gsRoom:!!(here&&(box.length||present)),gsOffering:!!(here&&offer),
+   gsLabel:offer?item[present.type].name:present?'留给你的':'窗边的小匣',
+   gsFloorName:here&&offer?'看看它带来的礼物':'滚个球',gsReturn:!!(d.hvPlace==='lane'&&!d.gsBackDoor&&offer&&d.xTogether&&!d.tlLive&&!d.csActive)})
+ },
+ gsWelcome(){
+  if(!active(this)||!this.data.hv||!this.data.hvRoom||!this.data.gsOffering||!this.data.hvSeated||this.data.hvSheet||this.data.hvHidden||!this.game)return
+  const g=state(this.mem).present
+  if(!g||this.gsShown===g.id||this.data.hvAction==='回来')return
+  if(this.data.xInvitation)this.xDecline()
+  this.gsShown=g.id
+  this.game.hearthAct('parcel',g.type)
+ },
+ gsHome(){
+  if(!active(this)||this.haRoute||this.tlState||this.data.csActive)return
+  this.hvClose()
+  this.haThrough('room',()=>this.hvShow('room',true))
+ },
+ gsOpen(e){
+  if(!active(this)||!this.data.hvRoom||this.haRoute||this.data.haCarry)return
+  const {present,box}=state(this.mem),id=e&&key(e)
+  const g=id?box.find(x=>x.id===id)||present:present||box[0]
+  if(g)show(this,g)
+ },
+ gsExpand(){
+  const {box,present}=state(this.mem)
+  const cards=[present,...box].filter(g=>g&&g.id!==this.data.gsId)
+  this.setData({gsCards:cards.map(decorate),gsMore:false})
+ },
+ gsKeep(){
+  if(!active(this)||!this.data.hvParcel)return
+  const {present,box,j}=state(this.mem)
+  if(!present||present.id!==this.data.gsId||box.some(g=>g.date===present.date))return
+  const saved={...present,received:today()}
+  if(!this.hvKeep({pals:{...j,pending:null,later:'',box:[saved,...box]}}))return
+  this.game.hearthAct(this.mem.look&&this.mem.look.shape===2?'rub':'pet')
+  show(this,saved)
+  this.setData({haPause:'gsThanks',gsBy:'收好了 · '+this.mem.name+(this.mem.look&&this.mem.look.shape===2?'蹭了蹭你的手':'轻轻摇了摇尾巴')})
+ },
+ gsLater(){
+  if(!active(this)||!this.data.hvParcel)return
+  const {present,j}=state(this.mem)
+  if(!present||present.id!==this.data.gsId)return this.hvClose()
+  if(!this.hvKeep({pals:{...j,later:present.id,pending:present}}))return
+  this.hvClose();this.game.hearthAct('settle')
+  this.hvHint('放在窗边了，想看时再打开')
+ },
+ gsFollow(){
+  if(!active(this)||!this.data.hvParcel||this.haRoute)return
+  if(this.trLite||!this.game)return this.hvHint('街道暂时打不开，小匣里的礼物还在。')
+  const g=current(this)
+  if(!g)return
+  this.hvClose()
+  this.haThrough('lane',()=>{
+   this.hvShow('lane',true)
+   this.xSolo=false;this.dpBuddy=g.who;this.xPartner=false;this.xReflect()
+   this.gsWalk=g
+   const n=this.mem.name,friend=names[g.who]
+   this.setData({gsReturn:false,gsWalking:true,gsMet:false,hvVisible:false,hvHintText:'',gsStep:n+'跑了几步，回头看你',gsWhere:'风铃街 · 去找'+friend,gsNext:'跟上它',gsBack:'回小屋'})
+   this.game.hearthAct('leadStart',g.who)
+  })
+ },
+ gsNextStep(){
+  if(!this.gsWalk||this.haRoute||this.data.gsBusy)return
+  const g=this.gsWalk
+  if(!this.data.gsMet){
+   this.setData({gsBusy:true,gsStep:'它知道该往哪边走',gsNext:'一起走着…'})
+   this.game.hearthAct('leadGo',()=>{
+    if(this.gsWalk!==g||!this.data.gsWalking||this.gone||this.haRoute)return
+    const cat=g.who==='cat'
+    this.setData({gsBusy:false,gsMet:true,gsStep:names[g.who]+(cat?'从花铺旁探出了头':'摇着尾巴迎了过来'),gsNext:cat?'一起追蝶':'一起传球'})
+   })
+   return
+  }
+  this.gsWalk=null
+  this.game.hearthAct('leadEnd')
+  this.setData({gsWalking:false,hvVisible:true,gsReturn:false,gsBackDoor:true})
+  this.xMeet()
+  if(this.xPartner)this.xPass()
+ },
+ gsBackHome(){
+  if(this.haRoute||this.tlState||!this.data.hv||this.data.hvPlace!=='lane')return
+  this.gsWalk=null
+  this.haThrough('room',()=>this.hvShow('room',true))
+ }
+}
+module.exports={make,state,methods}
+
+modules["sharing"]=module.exports})();
 (()=>{let module={exports:{}};
 // Personal memories stay in the diary. Flowers and stars hold references only.
 // Family contributions are fetched again on each entry and never copied here.
@@ -22687,7 +23007,7 @@ module.exports={
   this.dpWalker=null;this.dpFestIndex=seasonOf(this.mem)
   this.setData({dpPath:'',dpWay:'',dpRepeat:starts[this.dpFestIndex],dpMark:false,dpCompany:this.xPartner?this.dpBuddy==="cat"?"团子":"豆豆":""})
   this.setData({xTravel:'',xWatching:false,xDim:'',xControl:'',xInvitation:false,xSpeech:'',xSeason:this.data.hvPlace==='hill',xCompanion:this.data.hvPlace==="lane"&&this.xPartner&&!this.xSolo,xCeremony:false})
-  render(this);this.xFamilyRefresh()
+  render(this);if(this.gsRefresh)this.gsRefresh();this.xFamilyRefresh()
   if(this.dpReverse){this.dpReverse=false;this.game.hearthAct('enterBack')}
   if(this.dpWaterNext&&this.data.hvPlace==='grove'){this.xKey=this.dpWaterNext;this.dpWaterNext=null;this.dpWater()}
   if(this.dpNext){
@@ -22731,7 +23051,7 @@ module.exports={
  },
  xSwitch(){
   if(!this.data.xHasPet){this.hvClose();this.hvDestination=this.data.hvPlace;this.xSolo=false;this.hvJoin(true);return}
-  this.xSolo=!this.xSolo;if(this.xSolo)this.xPartner=false;this.hvClose();render(this);this.setData({xCompanion:this.data.hvPlace==='lane'&&!!this.xPartner&&this.data.xTogether})
+  this.xSolo=!this.xSolo;this.setData({gsBackDoor:false});if(this.xSolo)this.xPartner=false;this.hvClose();render(this);if(this.gsRefresh)this.gsRefresh();this.setData({xCompanion:this.data.hvPlace==='lane'&&!!this.xPartner&&this.data.xTogether})
  },
  xMenu(){
   if(this.tlState)return this.tlOpen()
@@ -23191,7 +23511,7 @@ const pictures=["data:image/jpeg;base64,/9j//gAQTGF2YzYxLjE5LjEwMAD/2wBDAAgKCgsK
 const asset={grove:3,lane:3,hill:3,map:0,hall:1,room:2,bridge:3}
 const copy={grove:'回忆花园',lane:'风铃街',hill:'星空山丘',map:'我的家园',hall:'思念花园',room:'私人小屋',bridge:'风铃桥'}
 const id=e=>e.currentTarget.dataset.id
-const blank={hvPals:false,hvLivePanel:false,...require("./town-live.js").tlClear,hvDeep:false,...require("./deep.js").dpClear,hvJourney:false,...require("./outing6.js").xClear,hvBond:false,bnChoosing:false,bnType:"",bnHue:0,bnLink:"",bnHabit:0,bnWays:[],bnErr:"",bn:false,bnVisit:false,bnJournal:false,bnDay:false,bnItem:false,bnThing:false,bnObject:false,bnRemove:false,bnSetup:false,bnDetail:false,bnText:'',bnTitle:'',bnRows:[],bnPhoto:'',bnDays:[],bnItems:[],bnDate:'',bnDayName:'',bnNote:'',bnSource:'',bnStar:'',bnAnswer:'',bnUnread:false,bnPose:'',bnStamp:'',bnLabel:'',hvManage:false,hvEditingStory:false,hvDraftConfirm:false,trForFine:false,trNormalJoin:true,trSubmit:'和它在一起',trPhoto:'',trCue:'',trSwatches:[],vaPanel:false,vaKey:'',vaCode:'',haPause:'',haRehang:false,haPicker:false,haFocus:false,haNote:'',haRest:false,haStudio:false,haConfirm:false,haSaving:false,haUndo:false,haChoices:[],haBroken:false,hvSheet:false,hvJoin:false,hvFrame:false,hvMail:false,hvBook:false,hvSettings:false,hvDelete:false,hvChoice:false,hvRows:[],hvStory:false,hvInfo:false,hvLarge:false,hvFull:'',hvCaption:'',hvEditing:'',hvWrite:'',hvField:'',hvNote:'',hvTitle:''}
+const blank={hvParcel:false,hvPals:false,hvLivePanel:false,...require("./town-live.js").tlClear,hvDeep:false,...require("./deep.js").dpClear,hvJourney:false,...require("./outing6.js").xClear,hvBond:false,bnChoosing:false,bnType:"",bnHue:0,bnLink:"",bnHabit:0,bnWays:[],bnErr:"",bn:false,bnVisit:false,bnJournal:false,bnDay:false,bnItem:false,bnThing:false,bnObject:false,bnRemove:false,bnSetup:false,bnDetail:false,bnText:'',bnTitle:'',bnRows:[],bnPhoto:'',bnDays:[],bnItems:[],bnDate:'',bnDayName:'',bnNote:'',bnSource:'',bnStar:'',bnAnswer:'',bnUnread:false,bnPose:'',bnStamp:'',bnLabel:'',hvManage:false,hvEditingStory:false,hvDraftConfirm:false,trForFine:false,trNormalJoin:true,trSubmit:'和它在一起',trPhoto:'',trCue:'',trSwatches:[],vaPanel:false,vaKey:'',vaCode:'',haPause:'',haRehang:false,haPicker:false,haFocus:false,haNote:'',haRest:false,haStudio:false,haConfirm:false,haSaving:false,haUndo:false,haChoices:[],haBroken:false,hvSheet:false,hvJoin:false,hvFrame:false,hvMail:false,hvBook:false,hvSettings:false,hvDelete:false,hvChoice:false,hvRows:[],hvStory:false,hvInfo:false,hvLarge:false,hvFull:'',hvCaption:'',hvEditing:'',hvWrite:'',hvField:'',hvNote:'',hvTitle:''}
 const letters=()=>require('./letters.js')
 const notes=m=>letters().allMail(m)
 const identity=m=>m.custom?m.name:(m.haven||{}).name||''
@@ -23223,6 +23543,7 @@ module.exports={
   if(this.plRefresh)this.plRefresh()
   this.haRefresh()
   if(this.bnRefresh)this.bnRefresh()
+  if(this.gsRefresh)this.gsRefresh()
  },
  hvKeep(changes,patch={}){
   const h=Object.assign({},this.mem.haven||{},changes)
@@ -23234,7 +23555,7 @@ module.exports={
   this.hvTimer=setTimeout(()=>{if(!this.gone)this.setData({hvHintText:''})},2080)
  },
  hvShow(where,live=false){
-  this.plFilm=null
+  this.plFilm=null;this.gsWalk=null;this.gsShown=''
   if(this.tlState||this.data.tlSheet||this.data.csActive)this.tlExit()
   this.xRequest=(this.xRequest||0)+1;this.xHop=(this.xHop||0)+1
   this.bnPending=null;this.bnMailParent=false;this.mailDraft='';this.hvSeq++;clearTimeout(this.hvTimer);clearTimeout(this.hvFetch)
@@ -23244,14 +23565,14 @@ module.exports={
    if(live){this.game.visit('yard');this.game.dress(rights.dressed(this.mem));this.game.hearth(where)}
   }
   this.setData(Object.assign({},blank,{
-   plShowing:false,hv:true,xOutdoor:['grove','lane','hill'].includes(where),xInvitation:false,xCompanion:false,xSeason:false,xWatching:false,xTravel:'',hvStage:live?'hvActive hvLive':'hvActive',hvPlace:where,hvImage:where==='hall'?this.hvArt(this.haTheme()):pictures[asset[where]],
+   gsWalking:false,gsBusy:false,gsBackDoor:false,plShowing:false,hv:true,xOutdoor:['grove','lane','hill'].includes(where),xInvitation:false,xCompanion:false,xSeason:false,xWatching:false,xTravel:'',hvStage:live?'hvActive hvLive':'hvActive',hvPlace:where,hvImage:where==='hall'?this.hvArt(this.haTheme()):pictures[asset[where]],
    haTone:this.haTheme(),hvMap:where==='map',hvHall:where==='hall',hvRoom:where==='room',hvBridge:where==='bridge',hvAway:where!=='map',
    hvRoving:false,hvSeated:where==='room'&&live,hvCharacters:live,hvEmptyRoom:where==='room'&&!live,hvLocation:copy[where],hvHintText:'',hvZoom:'',hvHidden:false,hvVisible:true,hvMoving:false,
    hvAction:'滚小球',hvFocus:'靠近',loading:'',normal:false,home:false,field:false,lake:false,intro:false,editAllowed:false,veil:false,covered:'',msg:'',sampleHome:false
   }))
   this.hvRefresh()
   if(this.data.xOutdoor)this.xEnter()
-  if(this.hvLive){if(where==='room'){this.trGreet();if(this.xArm)this.xArm()}this.game.step(.016);if(this.start)this.start()}
+  if(this.hvLive){if(where==='room'){this.trGreet();if(this.xArm)this.xArm();if(this.gsWelcome)this.gsWelcome()}this.game.step(.016);if(this.start)this.start()}
  },
  haLeaveWorld(){
   this.dismiss();this.stickEnd();this.lookEnd();this.bsStop();this.bsReset();this.liReset();this.nReset()
@@ -23263,6 +23584,7 @@ module.exports={
   catch(e){this.message('没有读到本机档案，请重新打开。');return false}
  },
  hvMapBack(){
+  if(this.gsWalk)return this.gsBackHome()
   if(this.plFilm)return this.plEnd({currentTarget:{dataset:{id:"back"}}})
   if(this.data.hvMoving||this.hvWalk||this.haRoute)return
   this.haThrough('map',()=>{
@@ -23340,8 +23662,8 @@ module.exports={
    return
   }
   this.bnPending=null;this.bnMailParent=false
-  if(this.data.hvJoin){this.trDraftPhoto='';this.trColors=[]}if(this.data.vaPanel)this.vaClear();if(this.data.haStudio){this.haCancel();return}this.hvSeq++;if(this.data.haRest)this.setData({hvVisible:true});this.setData(blank)},
- hvQuiet(){if(this.data.xOutdoor&&!this.data.xWatching)this.xStop();if(this.data.xInvitation)this.xDecline();if(this.data.haStudio)return;const hidden=!this.data.hvHidden;this.setData({hvHidden:hidden,hvVisible:!hidden,hvHintText:''})},
+  if(this.data.hvJoin){this.trDraftPhoto='';this.trColors=[]}if(this.data.vaPanel)this.vaClear();if(this.data.haStudio){this.haCancel();return}this.hvSeq++;if(this.data.haRest)this.setData({hvVisible:true});this.setData(blank);if(this.gsWelcome)this.gsWelcome()},
+ hvQuiet(){if(this.data.xOutdoor&&!this.data.xWatching)this.xStop();if(this.data.xInvitation)this.xDecline();if(this.data.haStudio)return;const hidden=!this.data.hvHidden;this.setData({hvHidden:hidden,hvVisible:!hidden,hvHintText:''});if(!hidden&&this.gsWelcome)this.gsWelcome()},
  hvJoin(keep){
   if(keep!==true&&this.data.hvRoom)this.hvDestination='room'
   if(this.mem.custom||this.demoMode){this.hvProceed();return}
@@ -23418,6 +23740,7 @@ module.exports={
   clearTimeout(this.hvFetch)
   this.setData({hvRoving:roam,hvSeated:!roam,hvAction:'滚小球',hvZoom:'',hvFocus:'靠近'})
   this.game.hearthAct(roam?'wander':'seat')
+  if(!roam&&this.gsWelcome)this.gsWelcome()
   if(roam)this.hvHint('点地毯走动 · 点窗边去花房')
  },
  hvSpot(e){
@@ -23428,10 +23751,11 @@ module.exports={
  hvActionTap(e){
   if(this.data.xInvitation)this.xDecline()
   let what=id(e)
+  if(e.currentTarget.dataset.parcel&&this.data.gsOffering&&this.data.hvAction!=='回来')return this.gsOpen()
   if(what==='near'){const z=!this.data.hvZoom;this.setData({hvZoom:z?'hvNear':'',hvFocus:z?'退后':'靠近'})}
   if(what==='fetch'){
    if(this.data.hvAction==='回来'){what='nap';clearTimeout(this.hvFetch);this.setData({hvAction:'滚小球'})}
-   else{this.setData({hvAction:'回来'});clearTimeout(this.hvFetch);this.hvFetch=setTimeout(()=>{if(!this.gone)this.setData({hvAction:'滚小球'})},4400)}
+   else{this.setData({hvAction:'回来'});clearTimeout(this.hvFetch);this.hvFetch=setTimeout(()=>{if(!this.gone){this.setData({hvAction:'滚小球'});if(this.gsWelcome)this.gsWelcome()}},4400)}
   }
   if(what==='pet'){clearTimeout(this.hvFetch);this.setData({hvAction:'滚小球'})}
   this.trRecord(what);this.game.hearthAct(what)
@@ -23636,7 +23960,7 @@ const likeness=require('../../likeness.js')
 const navigation=require('../../navigation.js')
 const arrival=require('../../arrival.js')
 const letters=require('../../letters.js')
-Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),require('../../deep.js'),require('../../outing6.js'),require('../../playmates.js').methods,require('../../bond.js'),require('../../nav-touch.js'),require("../../home-thread.js"),require("../../vault.js"),require("../../shop.js"),require("../../ornaments.js"),require("../../homecoming.js"),require("../../haven.js"),book,likeness.methods,navigation.methods,arrival.methods,letters.methods,seasons.methods,companion.methods,yard.methods,daily.methods,anniversary.methods,family.methods,studio.methods,ritual.methods,nature.methods,require('../../recognition.js').methods,require('../../reunion.js').methods,require('../../yesterday.js').methods,require('../../away.js').methods,require('../../feelings.js').methods,require('../../habits.js').methods,require('../../recall.js').methods,require('../../together.js').methods,require('../../surprises.js').methods,require('../../homelife.js').methods,require('../../greeting.js').methods,require('../../beside.js').methods,require('../../parting.js').methods,require('../../firstvisit.js').methods,require('../../familiar.js').methods,sound.methods,{
+Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),require('../../deep.js'),require('../../outing6.js'),require('../../playmates.js').methods,require('../../sharing.js').methods,require('../../bond.js'),require('../../nav-touch.js'),require("../../home-thread.js"),require("../../vault.js"),require("../../shop.js"),require("../../ornaments.js"),require("../../homecoming.js"),require("../../haven.js"),book,likeness.methods,navigation.methods,arrival.methods,letters.methods,seasons.methods,companion.methods,yard.methods,daily.methods,anniversary.methods,family.methods,studio.methods,ritual.methods,nature.methods,require('../../recognition.js').methods,require('../../reunion.js').methods,require('../../yesterday.js').methods,require('../../away.js').methods,require('../../feelings.js').methods,require('../../habits.js').methods,require('../../recall.js').methods,require('../../together.js').methods,require('../../surprises.js').methods,require('../../homelife.js').methods,require('../../greeting.js').methods,require('../../beside.js').methods,require('../../parting.js').methods,require('../../firstvisit.js').methods,require('../../familiar.js').methods,sound.methods,{
  data:{trBack:'返回小院',familyBadge:'家人信箱',top:16,below:64,loading:'风铃响了…',modal:false,kx:0,ky:0,padClass:'sleep',a:-99,b:0,c:-99,d:0,showPal:false,status:'抛球',heart:false,veil:false,error:'',msg:''},
  onLoad(options={}){
   family.methods.onLoad.call(this,options)
@@ -24603,7 +24927,7 @@ function installMobile(){
   if(!Object.values(page.audioLevels).some(Boolean))notify('请先在小院的声音设置里选择音量。')
  }
  get('Share').onclick=async()=>{
-  const url=location.origin+location.pathname+'?v=pals1'
+  const url=location.origin+location.pathname+'?v=giving1'
   notify('可用微信右上角转发，也可以长按复制网址。')
   link.value=url;link.hidden=false
   if(navigator.share){
