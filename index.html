@@ -21278,6 +21278,7 @@ function inspect(buffer,code){
  check(n>0&&n<=plain.length-4)
  const payload=JSON.parse(text(plain.subarray(4,n+4)),(k,v)=>{
   check(!['__proto__','constructor','prototype'].includes(k))
+  if(k==='lfClip'&&v){check(require('./life.js').validClip(v),'备份含无法读取的声音或视频，请保留原件。');return v}
   if(typeof v==='string')check(!/^(?:https?:|wxfile:|file:|data:|javascript:)/i.test(v)||['text','story','note','title','cue','reply','name','draft','call','engraving'].includes(k))
   return v
  })
@@ -23860,6 +23861,7 @@ const methods={
   if(id==='sendBackup'){
    const raw=await new Promise((ok,no)=>wx.getRandomValues({length:56,success:v=>ok(new Uint8Array(v.randomValues)),fail:no}))
    const z=vault.pack(m,raw)
+   vault.inspect(z.buffer,z.code)
    if(z.buffer.byteLength>1200000)throw Error('超过中转上限，请改用本机加密备份。')
    const info={id:await W.token(),owner:await W.token(),day:Date.now()}
    await W.send({...info,op:'vault',body:wx.arrayBufferToBase64(z.buffer)})
