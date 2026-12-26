@@ -2034,6 +2034,100 @@ img{pointer-events:none}
 .nvEdit span,.nvGameCap span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nvArt div,.nvArt div:before,.nvArt div:after{pointer-events:none;position:absolute}
 .nvArt div:before,.nvArt div:after{content:''}
+:root {
+ --insetTop: env(safe-area-inset-top,0px);
+ --insetB: env(safe-area-inset-bottom,0px);
+ --barTop: calc(var(--insetTop) + 12px);
+ --edge: max(2.8%,calc(var(--insetB) + 8px));
+ --keyboard: 0px;
+ -webkit-text-size-adjust:100%;
+ overscroll-behavior:none;
+}
+body{overscroll-behavior:none}
+.stage{-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-touch-callout:none}
+.stage canvas,.pad,.xpGround,.bnTouch,#stSource,.gdCanvas [data-move]{touch-action:none}
+.stage [scroll-y],.stage .sheet,.wbPanel{touch-action:pan-y;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.stage input,.stage textarea,.wbLink{font-size:16px!important;touch-action:manipulation;-webkit-user-select:text;user-select:text;-webkit-touch-callout:default;scroll-margin:16px}
+.stage [data-tap]:active,.wbPanel button:active,.wbCapsule button:active{filter:brightness(.88)}
+.stage .hvBox{max-height:min(85%,calc(100% - var(--insetTop) - 20px));margin-bottom:max(12px,calc(var(--insetB) + 6px))}
+.stage .hvMask{height:auto;bottom:var(--keyboard)}
+.stage .hvX{width:44px;line-height:44px;top:6px;right:6px}
+.hvMark,.hvTop{height:40px;max-width:calc(92% - 104px);left:4%}
+.hvMark span,.hvLoc{overflow:hidden;text-overflow:ellipsis}
+.hvMark span{flex-shrink:1}
+.hvBack{flex:none;line-height:22px}
+.hvSmall[data-tap]{min-height:36px}
+.hvSmall.haDone{left:calc(4% + 80px)}
+.hvSmall.haStyle{min-width:56px;justify-content:center}
+.hvDock,.hvMapFoot,.xpRoute{bottom:var(--edge)}
+.haLabel,.haHallLink,.haBridgeLink,.bnAccess{bottom:calc(var(--edge) + 77px)}
+.hvSign,.hvGoYard{min-height:43px;box-sizing:border-box}
+.hvMapFoot .hvSub{font-size:12px}
+.hvScreen .hvSmall.xpGarden{top:max(22%,calc(var(--barTop) + 89px))}
+.hvScreen .xpAsk{top:max(20%,calc(var(--barTop) + 89px))}
+.wbCapsule,.wbShade,.wbHint{position:absolute;z-index:45;color:#214d40;font:14px/1.5 system-ui,sans-serif}
+.wbCapsule{top:calc(var(--barTop) + 2px);right:4%;display:flex;align-items:center;height:34px;background:#fffcf0ee;border:1px solid #ffffffcf;box-shadow:0 2px 10px #18271429;border-radius:22px}
+.wbCapsule:before{content:"";position:absolute;left:50%;height:18px;width:1px;background:#26443440}
+.wbCapsule button,.wbPanel button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:24px;touch-action:manipulation}
+.wbCapsule button{width:46px}
+.wbCapsule svg,.wbPanel svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.wbShade{inset:0;z-index:64;display:flex;align-items:flex-end;background:#122c2866}
+.wbPanel{box-sizing:border-box;overflow-y:auto;width:100%;max-height:calc(100% - var(--barTop));padding:12px 20px calc(14px + var(--insetB));background:#fffaed;border-radius:26px 26px 0 0;box-shadow:0 -8px 32px #16221924;text-align:center}
+.wbPanel:before{display:block;content:"";width:34px;height:4px;border-radius:4px;background:#dcdcc9;margin:0 auto 16px}
+.wbPanel strong{font-size:17px;font-weight:600}
+.wbPanel .wbNote{font-size:12px;color:#6f7360;margin:4px 0 14px}
+.wbRow{display:flex;justify-content:space-evenly;padding:4px 0 14px}
+.wbRow button{width:32%;gap:9px;flex-direction:column;font-size:13px}
+.wbRow svg{padding:15px;border-radius:19px;background:#e7eedf}
+.wbRow button:nth-child(2) svg{background:#f6e9cc;color:#815925}
+.wbPanel .wbCancel{width:100%;background:#e9efdf;min-height:46px;font-size:16px;font-weight:600}
+.wbMsg{font-size:13px;margin-bottom:12px}
+.wbLink{box-sizing:border-box;width:100%;padding:10px;border-radius:12px;border:1px solid #ccd4c4;margin:0 0 10px}
+.wbHint{left:50%;bottom:calc(var(--edge) + 10px);transform:translateX(-50%);border-radius:30px;padding:9px 18px;background:#16382cd9;color:white;white-space:nowrap;pointer-events:none}
+.stage[data-viewing] .hvScreen>[data-if=hvMap]{display:none}
+@media(prefers-reduced-motion:no-preference){
+ .wbPanel{animation:wbUp .2s ease-out}
+ @keyframes wbUp{from{transform:translateY(10px);opacity:.5}}
+}
+@media(max-width:780px) and (orientation:portrait),(pointer:coarse) and (max-aspect-ratio:3/4){
+ aside{display:none}
+ .stage{width:100vw;max-width:72vh;max-width:max(540px,72dvh)}
+}
+@media(max-width:540px) and (orientation:portrait){.stage{max-width:none}}
+@media(max-width:365px),(max-height:620px){
+ .hvMapFoot .hvSub{font-size:10px}
+ .hvMapFoot .hvGoYard{font-size:12px;padding:10px;right:9px}
+ .hvGoYard img{display:none}
+ .hvMapFoot .hvWelcome,.hvMapFoot .hvSub{max-width:calc(100% - 109px)}
+ .hvMark,.hvTop{font-size:13px}
+ .hvMark{letter-spacing:0;padding:6px 11px}
+ .hvSmall[data-tap]{padding:6px 9px;min-height:34px}
+ .hvSmall.haDone{left:calc(4% + 73px)}
+ .hvSign{min-height:39px}
+ .hvDock{padding:4px}
+ .hvTap{height:48px}
+ .haLabel,.haHallLink,.haBridgeLink,.bnAccess{bottom:calc(var(--edge) + 65px)}
+ .stage .hvBox{padding:21px 16px 16px;max-height:calc(100% - var(--insetTop) - var(--insetB) - 26px)}
+}
+@media(orientation:landscape) and (max-height:540px) and (pointer:coarse){
+ aside{display:none}
+ .stage{width:min(100vw,max(320px,72dvh))}
+}
+/* Keep the town gate tap area clear of the direct street shortcut. */
+.hvGate{top:auto;bottom:59%;height:calc(15% - 40px);min-height:42px}
+#hvPhotoBox,#fxStrip,#hgHold{touch-action:none}
+.trPick,.trWay{line-height:38px}
+@media(max-height:675px){
+ .trPick,.trWay{line-height:34px}
+}
+@media(max-width:540px){.stage[data-typing]{width:100vw}}
+.wbPanel .wbMsg{color:#3c6153}
+.wbPanel .wbLink{color:#224838;background:#f5f2e4}
+.wbPanel .wbCancel{margin-top:2px}
+
+.stage[data-sample] .hvBadge{display:none}
+.stage[data-sample] .hvLoc{font-size:13px;line-height:17px}
+.stage[data-sample] .hvLoc:after{content:"试住 · 不保存";display:block;font-size:10px;line-height:13px;color:#ffedb6;font-weight:500}
 </style><body><aside><div class="brand">风 铃 小 镇　/　网页试玩</div><h1>一起回家。</h1><p>走进私人小屋，给它起个小名，<br>也可以先试住，看看这里的生活。</p><i></i><p>在纪念堂留下一束花，<br>和它去风铃街走走。</p><p>这个入口支持单人体验。</p><footer>试玩请用测试资料。照片和信件保存在当前浏览器。</footer></aside><div data-class="stage {{layout}} {{hvStage}}">
  <img data-if="hv" hidden data-class="hvLand {{hvZoom}} {{gdShift}}" bindload="haLoaded" binderror="haError" data-src="{{hvImage}}" mode="scaleToFill">
  <canvas id="field" class="field"></canvas>
@@ -11967,8 +12061,8 @@ const methods={
   if(!this.audioOn&&this.player)this.player.pause()
   this.audioUI()
  },
- audioToggle(){
-  if(!this.data.audioPanel)return
+ audioToggle(origin){
+  if(!this.data.audioPanel&&origin!=='mobileMenu')return
   this.audioWarning=''
   if(this.player){this.player.close();this.player=null}
   if(this.audioOn)this.audioOn=false
@@ -24075,4 +24169,125 @@ Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),req
 }))
 
 modules["pages/field/field"]=module.exports})();
-launch()</script></body></html>
+function installMobile(){
+ const stage=document.querySelector('.stage'),root=document.documentElement
+ const icon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+path+'</svg>'
+ const more=icon('<g fill="currentColor" stroke="none"><circle cx="4" cy="12" r="2"/><circle cx="12" cy="12" r="2.8"/><circle cx="20" cy="12" r="2"/></g>')
+ const ring=icon('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/>')
+ const sound=icon('<path d="M3 9h4l5-4v14l-5-4H3zM16 9q3 3 0 6M19 5q6 7 0 14"/>')
+ const share=icon('<path d="M12 15V3m-5 5 5-5 5 5M5 11H4v9h16v-9h-1"/>')
+ const box=icon('<path d="M3 4h18v5H3zM5 9v11h14V9m-9 4h4"/>')
+ const house=icon('<path d="M2 11 12 3l10 8M5 9v11h5v-6h4v6h5V9"/>')
+ stage.insertAdjacentHTML('beforeend',`
+  <div class="wbCapsule" hidden>
+   <button aria-label="更多操作" aria-haspopup="dialog" class="wbMore">${more}</button>
+   <button aria-label="收起界面，静静待着" class="wbView">${ring}</button>
+  </div>
+  <div class="wbHint" hidden role="status">轻点画面，恢复操作</div>
+  <div class="wbShade" hidden>
+   <section role="dialog" aria-modal="true" aria-label="风铃小镇" class="wbPanel">
+    <strong>风铃小镇</strong>
+    <div class="wbNote">单人试玩 · 照片与回忆仅保存在当前浏览器</div>
+    <div class="wbRow">
+     <button class="wbSound">${sound}<span></span></button>
+     <button class="wbShare">${share}分享小镇</button>
+     <button class="wbBackup">${box}备份与恢复</button>
+     <button class="wbHome">${house}回到家园</button>
+    </div>
+    <div class="wbMsg" role="status" hidden></div>
+    <input aria-label="试玩网址" readonly class="wbLink" hidden>
+    <button class="wbCancel">取消</button>
+   </section>
+  </div>`)
+ const get=s=>stage.querySelector('.wb'+s)
+ const cap=get('Capsule'),shade=get('Shade'),hint=get('Hint'),msg=get('Msg'),link=get('Link')
+ const d=page.data,screen=stage.querySelector('.hvScreen'),front=stage.querySelector('.front')
+ const set=page.setData,close=()=>{
+  shade.hidden=true;screen.removeAttribute('inert');front.removeAttribute('inert')
+  get('More').setAttribute('aria-expanded','false')
+ }
+ const notify=t=>{msg.textContent=t;msg.hidden=!t}
+ let fade
+ function update(){
+  const yard=!d.hv&&d.normal&&d.editAllowed&&!d.nvClear&&!d.modal&&!d.ydMode&&!d.gtOpen&&!d.arStage&&!d.nQuiet&&!page.round
+  const ready=(yard||d.hv&&d.hvVisible)&&!d.hvMoving&&!d.hvSheet&&!d.haVeil&&!d.haStudio&&!d.sp&&!d.hvHidden&&!d.tlLive&&!d.csActive
+  stage.toggleAttribute('data-sample',!!(d.hvAway&&d.hvSample))
+  const viewing=!!(d.hv&&d.hvHidden)
+  if(stage.hasAttribute('data-viewing')!==viewing){
+   stage.toggleAttribute('data-viewing',viewing)
+   clearTimeout(fade);hint.hidden=!viewing
+   if(viewing)fade=setTimeout(()=>hint.hidden=true,1900)
+  }
+  if(!ready&&!shade.hidden)close()
+  cap.hidden=!ready||!shade.hidden
+  if(!shade.hidden){
+   get('Sound span').textContent=page.audioOn?'关闭声音':'开启声音'
+   if(page.audioWarning)notify(page.audioWarning)
+  }
+ }
+ page.setData=patch=>{
+  set(patch)
+  if(['hv','hvVisible','hvMoving','hvSample','hvAway','hvSheet','haVeil','haStudio','sp','hvHidden','tlLive','csActive','audioSwitch','normal','editAllowed','nvClear','modal','ydMode','gtOpen','arStage','nQuiet'].some(k=>k in patch))update()
+ }
+ get('More').onclick=()=>{
+  if(!d.hv&&page.round)return
+  notify('');link.hidden=true
+  get('Home').hidden=!!(d.hv&&d.hvMap);get('Backup').hidden=!(d.hv&&d.hvMap)
+  shade.hidden=false;screen.setAttribute('inert','');front.setAttribute('inert','')
+  get('More').setAttribute('aria-expanded','true');update()
+ }
+ get('View').onclick=()=>{
+  if(d.hv)page.hvQuiet()
+  else{page.nvOpen();if(d.nvPanel)page.nvHide()}
+ }
+ function dismiss(){close();update()}
+ get('Cancel').onclick=dismiss
+ shade.onclick=e=>{if(e.target===shade)dismiss()}
+ get('Home').onclick=()=>{dismiss();page.hvMapBack()}
+ get('Backup').onclick=()=>{dismiss();page.vaOpen()}
+ get('Sound').onclick=()=>{
+  notify('');page.audioToggle('mobileMenu')
+  if(!Object.values(page.audioLevels).some(Boolean))notify('请先在小院的声音设置里选择音量。')
+ }
+ get('Share').onclick=async()=>{
+  const url=location.origin+location.pathname+'?v=mobile1'
+  notify('可用微信右上角转发，也可以长按复制网址。')
+  link.value=url;link.hidden=false
+  if(navigator.share){
+   try{await navigator.share({title:'风铃小镇',url});return}
+   catch(e){if(e.name==='AbortError')return}
+  }
+  try{await navigator.clipboard.writeText(url);link.hidden=true;notify('试玩链接已复制，可粘贴给朋友。')}
+  catch(_){link.hidden=false;link.value=url;link.select();notify('长按复制下方网址，或用微信右上角转发。')}
+ }
+ window.addEventListener('keydown',e=>{
+  if(!shade.hidden){e.stopImmediatePropagation();if(e.key==='Escape')dismiss()}
+ },true)
+ const vv=window.visualViewport
+ const inset=document.createElement('div')
+ inset.style.cssText='position:absolute;visibility:hidden;pointer-events:none;padding-top:var(--barTop)'
+ stage.appendChild(inset)
+ let frame
+ function measure(){
+  const top=Math.round(parseFloat(getComputedStyle(inset).paddingTop))
+  if(Number.isFinite(top)&&d.top!==top)page.setData({top,below:top+46})
+  const el=document.activeElement
+  const typing=el&&el.matches('input:not([readonly]),textarea')&&stage.contains(el)
+  const gap=typing&&vv&&Math.abs(vv.scale-1)<.02?Math.max(0,Math.round(stage.getBoundingClientRect().bottom-vv.height-vv.offsetTop)):0
+  stage.toggleAttribute('data-typing',!!typing)
+  root.style.setProperty('--keyboard',gap+'px')
+  if(typing&&el.closest('[scroll-y],.sheet')){
+   const sc=el.closest('[scroll-y],.sheet'),rect=el.getBoundingClientRect(),r=sc.getBoundingClientRect()
+   const limit=Math.min(r.bottom, vv?vv.height+vv.offsetTop:innerHeight)-14
+   if(rect.bottom>limit)sc.scrollTop+=rect.bottom-limit
+   else if(rect.top<r.top+10)sc.scrollTop+=rect.top-r.top-10
+  }
+ }
+ function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(measure)}
+ for(const target of [window,vv])if(target)target.addEventListener('resize',schedule)
+ if(vv)vv.addEventListener('scroll',schedule)
+ stage.addEventListener('focusin',schedule);stage.addEventListener('focusout',schedule)
+ measure();update()
+}
+
+launch();installMobile()</script></body></html>
