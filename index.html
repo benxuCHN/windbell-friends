@@ -2086,6 +2086,36 @@ THE SOFTWARE.
 .gsThanks .gsFollow{background:#236756;color:#fff}
 .gsThanks .hvLink{background:#e7efdf;color:#285449;border-radius:26px}
 .hvRoom .gsShelf{white-space:nowrap}
+.tnPanel{color:#224d41;overflow-wrap:anywhere}
+.tnIntro{margin:15px 0;background:linear-gradient(122deg,#faedcf,#ebefdb);border-radius:18px;padding:16px}
+.tnName{font-size:16px;font-weight:600}
+.tnRow{min-height:64px;display:flex;align-items:center;border-bottom:1px solid #e8dec7;padding:4px 0}
+.tnMain{flex:1;min-width:0;margin:0 10px}
+.tnRow .tnNote{margin:4px 0 0}
+.tnNote,.tnMeta{font-size:12px;line-height:1.6;color:#69684f}
+.tnMeta{color:#905a34;letter-spacing:.4px;padding-right:28px;min-height:20px}
+.tnSeal{width:38px;height:38px;display:flex;align-items:center;justify-content:center;background:#c2824b;border-radius:17px}
+.tnline{background:#987768}.tnthing{background:#598076}.tnrest{background:#6d7799}.tnfetch{background:#c46e56}
+.tnTools{display:flex;align-items:center;justify-content:space-between;margin:14px 0 9px}
+.tnChip,.tnPrimary,.tnSoft,.tnOff{box-sizing:border-box;min-height:44px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;text-align:center;line-height:1.45}
+.tnChip,.tnPrimary,.tnSoft{background:#e7ecdc;border-radius:23px;padding:7px 8px;width:48.7%}
+.tnOff{margin-top:5px;color:#48715f}
+.tnBody{margin-top:9px;font-size:14px;line-height:1.65;color:#4f5f50}
+.tnOption{padding:13px 14px;font-size:15px;line-height:1.65;background:#f4ecda;border-radius:15px;margin-top:10px}
+.tnChosen,.tnPrimary{background:#216352;color:#fff9e8}
+.tnPrimary{width:62%;font-size:15px}
+.tnSoft{width:35%;background:#eee9d9;color:#605d46}
+.tnQuote{font-size:17px;font-weight:550;line-height:1.55;margin-top:6px}
+.tnPanel .tnTools:last-child{margin-bottom:0}
+.hvScreen .hvMask.tnFloat{justify-content:flex-start}
+.hvScreen .tnFloat .hvBox{background:linear-gradient(135deg,#fff9e9,#fffaf1 67%,#edf2e0);padding:18px 20px 15px;margin-top:max(12%,calc(env(safe-area-inset-top) + 12px));max-height:43%}
+.tnFloat .hvShade{background:#1c271c2b}
+.tnRow:active,.tnChip:active,.tnPrimary:active,.tnSoft:active,.tnOption:active,.tnOff:active{opacity:.65}
+@media(max-width:365px),(max-height:635px){
+ .tnName{font-size:15px}.tnQuote{font-size:15px}.tnPrimary,.tnSoft,.tnChip{font-size:13px}
+ .tnTools{margin-top:10px}.tnBody{margin-top:5px;font-size:13px}.tnRow{min-height:55px}
+ .hvScreen .tnFloat .hvBox{padding:15px 15px 12px;margin-top:max(9%,calc(env(safe-area-inset-top) + 9px))}
+}
 body{margin:0;background:radial-gradient(ellipse at 25% 10%,#426e58,#12352f 78%);min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;gap:9vw;overflow:hidden}
 .stage{height:100vh;height:100dvh;width:min(100vw,52vh);flex:none;box-shadow:0 0 70px #08272160;user-select:none;-webkit-user-select:none;touch-action:none}
 [hidden]{display:none!important}
@@ -3936,6 +3966,7 @@ body{overscroll-behavior:none}
      <div class="hvTap" data-tap="hvActionTap" data-id="fetch"><img src="data:image/png;base64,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"><span data-text="hvAction"></span></div>
      <div class="hvTap" data-tap="hvActionTap" data-id="near"><img src="data:image/png;base64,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"><span data-text="hvFocus"></span></div>
      <div class="hvTap" data-tap="hvOld"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAYAAADimHc4AAAIOklEQVR4nO2dX0wUVxTGD7Wt9Q9KDbYR0kLTpMTUxCVY37SQNJVqotQXDdrAgyg+FQy+aCJggi8awCe1+oCpEn1R2kaLjQ1W3izE1dg0NmnAJmJSia5iRW2Ffmdhwroz9yyzM7OzzN5fMtw7y+7OPd83c+6dv5tFGl/RBviMNsBntAE+ow3wGW2Az3huQPGXX3yKYsZy/fyPv6DwjCxMrhKqKC8koiqi8QqUIUxBIAypulCeDHd1D5KLuGZAqKIih+hZG4SvpmDTTjSnOdzVFUHdMa4YEKpYGyJ62YNqDqZMIEI0qyzcdTGMuiMcG4CUU421Hmt+xohvEIF89UhJHeQARwZk4JofT8TplpC0ARM5f3QAVZQZTQR9wgfJ9gkODCjvQOqpIoGP3s+j997NpZ9/vYk5Mw1bN1BRQR5q6cfQ/Qd0+84Q9f3+J/3x1xBeETkc7rpUh9I2SRkA8Qsh/gApmD/3Lard+DltKV8dDaCm5QheNXN8705asfRD1NKb091X6ei5n+jJ02eYU5GFraB7kGySrAFNMKCRLGDxT0DYooJ8zFEgDGBu37lL2xCH2oSsZhjQRDZJ0oA117nAZKJh6/romm8QFAMY3hIOnfoeNUvCSEPFKG2RrAHjKExwzj97YBdqUwTJAGbTnlZlnwADbOtp+wNIP6VIPz1kQeWaVbT7qw2oTRE0Aw5++x11XupFzYpZxXaHpK4a0Lx9E61f/QlqUwTNADkNZZWhH7hCNnDVACtBg2aAFA/k1AZ4jRQP5NQGeI0UD+TUBniNFA/k1AZ4jRQP5NQGeI0UD+TUBniNFA/k1AZ4jRQP5PTWAL7CYXx8LIRqOyYTuycPL5fEiCo12EsD+rHcWGLb5AQpHsjpjQGTZ77Oo1pI0yBv8SJqrauCGflig9004Er/Lerp/y26PD6WbwW3i5dXVvIxlZYswyv24e9XxQM5vTJgzQCKQrIBB3uhbY/YYDcM4O9v/OasUnQV3D4+dGJ3+bw8VTyQ030DpJyfCBaYUTWY/29XAIORf0ZpV3tHVBAn8PJb66ope94czCWGl6eKB3JmhgF8coTXej5l6Abcb/HWwCkzESk3gIEJgzChgGywJPdtuti+V2xwMgaw+DUtR2nk6Sjm3CN77hy0pzahCVI8kNMrA7gTHuuargksflt9dTQYqcF2DeC0U3PgCExwZ82Ph7eE43t2iulIigdyemOAAbaEUnwkBDPayALjKodYUaUG2zWAv4e/LxEl+bOpKPdNKlr8Buaw1dz/l24Pv6D+u88xJ8Pt4Xap4OVzO6zx2ABmwgTrPoEbzgHEIjXY6v0qpO8xYOH3f7aI8ha8jjkzQ4//o32XHyQ0QmqX3I4AG7Cu/oByqDl/9mtUu3IBbQllYy4xp8MjdPTaY3ryfAxzZniIykNoK6R4IGcwDejpuxUdcqpoWJUzbfEN2IRDvRHUrOGhadkK886aFA/kDKYB+46doR96+1Azw2nnxMZ3ULPPtnN/K9OR1QUGjBQP5AymAVL6ubo9n7KRgpKB+4R1J++hZkaVhqR4IGcwDSje2oC/Zpys/QbSVnD91CH8fRUpHsgZPAOkz1cuz6bdq3NQS56DVyPUeWMENTNnWuoxrH51x0xqD+TMLAOaMeRcv3QeaskjdcZW7ZPaAzm1AXbRBsS9Px7p8zoFxWElqNRgq/dboTvhGPwwYG1dC90bfoiamQtVS5SHHhIhDUP5gCIfzY1HigdyBtMAaUdsBbaC40luBTVY+/sUa7/eEYtBH4qIwQ8DGCkN8Z5w7cqFVBmaj7nEdIaf4GDcIxpRHIxTpR9GigdyBtcA6XsMOB3x0FTVJ3DOb8ThaFXaMZDaJbcjwAYwfJNc/PU+VrARRYtxQiZ38oTMME7I3H+RUHiGrx/imwxVSPFAzmAbwKck2QTVPVpO4XvcWPy0PSXJ+GkAwyfl2QT17aLJEX97rQopHsgZfAMYNmHfsbOubQm85u/fkcaXpcSSDgYwnI7qMTSdTp8gwTm/DUNOKe3EIsUDOTPHAAP+ft5RUw1RVfBQc/+OzbaXz8tTxQM5M88AA95Z42X19N9SmsGil5Usiy7TaidrOvAyVPFAzsw1IB7uJ0YmO+psdLDTye/TQYoHcnprwEy6P8ArpHggpzcGTFyamN73B6QKKR7I6ZUB6Xt/QKqR4oGc7hsg5fxEsMCMqsH8f21AArQBr5JyAxiYMAgTCsgGPOTjQ7pSg7UB+ASmhEx0wv7fH5AOSPFATm8MMMCWUIqPhGBGG1ng9f0B6YAUD7Tx1gBmwgTrPsFKUKnBVu9Pd6R4IKc2wGukeCCnNsBrpHggpzbAa6R4IKc2wGukeCCnNsBrpHggpzbAa6R4IKc2wGukeCCnvwbw8xb0g1t9NMDqgtagGeD7o4sZnB8YR2GCD0OcadmF2hRBM2Dz3lac7rS+HCYlD+9mYAC7vByTiQx+fP0NGBBCaYskDShvQhpqJAviH/sSFAP4JL/8mJyU/oBDeSEMGCAFbAL/hEll+apAGNDZ3Rv9CRO1+EwKf8KEQRpqR/E1JiXcJ/CP+Fy+dhNzZoyrKNKRoeGH0bWeVyBVzo/hMNJPHUrbODCgIododJCIFmLKZB4RzSlM+c9YMRNnyl5eocw1AeLPKrU79IzFkQEM+oNq9AftlHkmQPysOuT9DnKAYwOYDNwSIL6zNd/AFQOYyT6hiRJ0zAHgMHJ+U7I5Px7XDDBASiokomqkpQpS7KzNQG5Aqi6UHUg5g+QirhsQz0R6GstBdQbyWsSNNCPhuQEaGW2Az2gDfEYb4DPaAJ/RBvjM/9nAr7s4EFlLAAAAAElFTkSuQmCC">旧物</div>
+     <div class="hvTap tnButton" data-if="haShowRest" hidden data-tap="tnHome"><img src="data:image/png;base64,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">它记得</div>
      <div class="hvTap" data-tap="hvWalkRoom"><img src="data:image/png;base64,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">走动</div>
     </div>
     <div class="hvDock" data-if="hvEmptyRoom" hidden><div class="hvWide" data-tap="hvOld">翻翻回忆</div><div class="hvWide hvDeep" data-tap="hvJoin">见见它</div></div>
@@ -4167,6 +4198,49 @@ body{overscroll-behavior:none}
       <div class="hvLink hvDanger" data-tap="tlManage" data-data-id="{{tlAction}}"><span data-text="tlLine"></span></div>
      </div>
      <div class="hvText hvDanger" data-if="tlReason" hidden><span data-text="tlReason"></span></div>
+    </div>
+    <div data-if="hvTender" hidden class="tnPanel">
+     <div data-if="tnList" hidden>
+      <div class="hvTitle"><span data-text="tnHead"></span></div>
+      <div class="tnIntro" data-if="tnEmpty" hidden>
+       <div class="tnName">从一个熟悉的动作开始</div>
+       <div class="tnBody">伸出手，摸摸它。以后在这间小屋里，它偶尔还会把头凑过来。</div>
+       <div class="hvBtn" data-tap="tnSoothe">轻轻摸摸它</div>
+      </div>
+      <div class="tnRow" data-each="tnRows" hidden data-row-data-id="[[id]]" data-tap="tnPick">
+       <div data-row-class="[[style]]"><img src="data:image/png;base64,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" class="sm"></div>
+       <div class="tnMain"><div class="tnName"><span data-cell="caption"></span></div><div class="tnNote"><span data-cell="info"></span></div></div><span>›</span>
+      </div>
+      <div class="tnTools"><div class="tnChip" data-tap="tnCompose">从信里选一句</div><div class="tnChip" data-tap="bnObjects"><span data-text="tnPlaced"></span></div></div>
+      <div class="tnNote"><span data-text="tnHint"></span></div>
+      <div class="tnOff" data-tap="tnPause"><span data-text="tnToggle"></span></div>
+     </div>
+     <div data-if="tnPicker" hidden>
+      <div class="hvTitle">想让它记住哪一句？</div>
+      <div class="tnNote">轻点一句，留给私人小屋。每封信选一句，最多选六封。删除原信，这句话也会取下。</div>
+      <div data-each="tnOptions" hidden data-row-class="[[style]]" data-tap="tnSelect" data-row-data-id="[[id]]"><span data-cell="text"></span></div>
+      <div data-if="tnHasPin" hidden class="hvLink" data-tap="tnSelect" data-id="off">取下这句话，保留原信</div>
+      <div class="hvLink" data-tap="tnBack">回到原信</div>
+     </div>
+     <div data-if="tnStage" hidden>
+      <div data-if="tnConfirm" hidden>
+       <div class="tnBody"><span data-text="tnConfirmText"></span></div>
+       <div class="tnTools"><div class="tnSoft" data-tap="tnRemove">取下</div><div class="tnPrimary" data-tap="tnBack">留着它</div></div>
+      </div>
+      <div wx:if="{{!tnConfirm}}">
+      <div class="tnMeta"><span data-text="tnStamp"></span></div>
+      <div class="tnBody" data-if="tnContext" hidden><span data-text="tnContext"></span></div>
+      <div class="tnQuote"><span data-text="tnLine"></span></div>
+      <div class="tnTools" data-if="tnAct" hidden>
+       <div class="tnSoft" data-tap="tnRemove">取下这段</div>
+       <div class="tnPrimary" data-tap="tnRespond"><span data-text="tnCue"></span></div>
+      </div>
+      <div class="tnTools" data-if="tnAgain" hidden>
+       <div class="tnSoft" data-tap="tnHome">再翻翻</div>
+       <div class="tnPrimary" data-tap="hvClose">陪在它身边</div>
+      </div>
+      </div>
+     </div>
     </div>
     <div data-if="hvParcel" hidden class="gsSheet">
      <div class="gsKicker"><span data-text="gsBy"></span></div>
@@ -4428,13 +4502,14 @@ body{overscroll-behavior:none}
      <div class="hvTitle">给它的信</div><div class="bnSmall">和私人信匣相通 · 这里写的信只收好，不生成回信</div>
      <textarea class="hvInput hvLetter" data-input="hvWords" data-value="{{hvWrite}}" placeholder="今天，想告诉你……" maxlength="800"></textarea>
      <div class="hvText">只有本机留存，不会寄出。共用设备的人可能看见。</div>
-     <div class="hvBtn" data-tap="hvSend">收进信封</div>
+     <div class="hvBtn" data-tap="hvSend">{{tnWriting ? '收好信，选一句' : '收进信封'}}</div>
      <div class="hvLabel" data-if="hvHasNotes" hidden>曾经写给它</div>
      <div class="hvRow" data-each="hvRows" hidden data-row-data-id="[[id]]" data-tap="hvRead"><span><span data-cell="label"></span></span></div>
     </div>
     <div data-if="hvInfo" hidden><div class="hvTitle"><span data-text="hvTitle"></span></div><div class="bnBar"><span><span data-text="bnSource"></span></span><div class="bnPill" data-tap="bnMailAction" data-id="star"><span data-text="bnStar"></span></div></div><div class="hvText hvBody"><span data-text="hvNote"></span></div><div class="bnCard" data-if="bnAnswer" hidden><div class="bnSmall">想象中的回信</div><div class="hvText hvBody"><span data-text="bnAnswer"></span></div></div>
      <div class="hvText" data-if="bnPose" hidden>它的小动作 · <span data-text="bnPose"></span></div>
      <div class="hvBtn" data-tap="bnMailAction" data-id="read" data-if="bnUnread" hidden>拆开想象中的回信</div>
+     <div class="hvBtn hvAlt tnPin" data-if="tnCanPin" hidden data-tap="tnLetter"><span data-text="tnPinLabel"></span></div>
      <div class="hvBtn" data-tap="hvMailTap">回到信封</div><div class="hvLink hvDanger" data-tap="hvAskLetter">删除这封信</div></div>
     <div data-if="hvDelete" hidden><div class="hvTitle"><span data-text="hvTitle"></span></div><div class="hvText"><span data-text="hvNote"></span></div><div class="hvBtn hvDangerBtn" data-tap="hvErase">确认删除</div><div class="hvLink" data-tap="hvReturnPanel">保留</div></div>
     <div data-if="hvBook" hidden>
@@ -6008,6 +6083,9 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   if(id!=='object')nextLife=time+14
   if(id==='settle'){dog.legs[1].rotation.z=0;invite=null;special='';goal=1;return}
   if(id!=='object'){if(special==='paw')dog.legs[1].rotation.z=0;invite=null;special=''}
+  if(id==='cuddle'||id==='greet'||id==='goodnight'){
+   nest=-99;idleAt=Infinity;throwAt=-99;pause=0;special=id;specialAt=time;pat=time;goal=1;return
+  }
   if(['paw','bring','listenEar','rub','blink','watch'].includes(id)){special=id;specialAt=time;goal=1;return}
   if(id==='object'){configure(cb);if(time<.2&&cb&&cb.kind==='bed')idleAt=cb.habit?7:3;return}
   if(id==='nest'&&thing){stroke=0;nest=time;pause=0;goal=1;throwAt=-99;idleAt=Infinity;return}
@@ -6139,7 +6217,33 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
     const age=time-specialAt,k=ease(age,0,.54)*(1-ease(age,2.6,3.72))
     dog.head.rotation.x-=.42*k;dog.head.rotation.z+=.18*k
     dog.ears[1].rotation.z-=.17*k;dog.tail.rotation.y+=.67*k*sin(age*8)
-    if(special==='paw'){
+    if(special==='goodnight'){
+     const down=ease(age,.12,1.7)
+     dog.head.rotation.x+=k*(.5+.24*down)
+     dog.head.rotation.y-=.41*down*k
+     dog.head.position.y-=.047*down*k
+     dog.ears[0].rotation.z+=.12*k*sin(Math.min(1,age/1.5)*4*PI)
+     dog.tail.rotation.y=(.4*sin(age*3)*(1-down)-.43*down)*k
+     hero.head.rotation.x+=.17*k
+    }else if(special==='greet'){
+     const lift=sin(Math.PI*ease(age,.14,2.72))*k
+     dog.head.rotation.x-=.18*lift
+     dog.head.rotation.y-=.46*k
+     dog.head.rotation.z+=dog.cat?.24*k*sin(age*4):-.31*lift
+     dog.body.position.x-=.08*lift
+     dog.body.position.y+=.055*lift
+     dog.tail.rotation.y=(dog.cat?.34:.85)*sin(age*(dog.cat?3.2:10.4))*k
+     hero.head.rotation.x+=.14*lift
+    }else if(special==='cuddle'){
+     const lean=k*(.83+.17*cos(age*4.15))
+     dog.head.rotation.y-=lean*(dog.cat?.51:.19)
+     dog.head.rotation.z+=lean*(dog.cat?.17:-.27)
+     dog.head.rotation.x+=lean*(dog.cat?.12:.26)
+     dog.body.position.x=-.08*lean
+     hero.head.rotation.x+=.18*lean
+     hero.head.rotation.z-=.09*lean
+     dog.tail.rotation.y=(dog.cat?.21:.63)*sin(age*(dog.cat?2.3:7))*k
+    }else if(special==='paw'){
      dog.legs[1].rotation.x-=1.23*k;dog.legs[1].rotation.z=.18*k
      dog.body.position.y+=.055*k
     }else if(special==='rub'){
@@ -6160,7 +6264,7 @@ module.exports=function({T,group,box,beam,oval,tube,ring,bake,daisy,hero,dog,mod
   carry()
   if(!bridge&&time-unwrapped<3.6)ball.visible=bs.visible=false
   const nap=!bridge&&!special&&lay>.83&&stroking<.14
-  const blink=nap||special==='blink'&&time-specialAt>.76&&time-specialAt<2.3||Math.abs(t%4.58-2.63)<.091
+  const blink=nap||special==='goodnight'&&time-specialAt>.61||special==='greet'&&dog.cat&&time-specialAt>1.36&&time-specialAt<2.41||special==='cuddle'&&time-specialAt>.87&&time-specialAt<2.57||special==='blink'&&time-specialAt>.76&&time-specialAt<2.3||Math.abs(t%4.58-2.63)<.091
   dog.sleepEyes.visible=blink;dog.eyes.visible=!blink;dog.eyes.scale.y=1
   if(dog.muzzle)dog.muzzle.scale.y=nap?.053:.79
   hero.lids.visible=Math.abs(t%5.1-3.2)<.11||nap&&t%14>9.65;hero.eyes.visible=!hero.lids.visible;hero.eyes.scale.y=1
@@ -20598,6 +20702,10 @@ module.exports={
   this.game.hearthAct('nap')
   const who=oneLine(this.mem.name||'它')
   const action=(this.mem.haven||{}).light?'窗外的灯还亮着。':'窗外的树影慢慢挪到了地毯上。'
+  if(this.tnPatch){
+   const patch=this.tnPatch('rest')
+   if(patch.tender)this.commit({haven:{...this.mem.haven,...patch}})
+  }
   this.hvPanel('rest')
   this.setData({haRest:true,hvVisible:false,haPause:'haPause',haHead:who+'靠着你，慢慢睡了',haRestLine:action})
  },
@@ -20908,8 +21016,9 @@ module.exports={
  trRecord(action){
   if(!this.mem.custom||this.demoMode||!['pet','fetch','nap'].includes(action))return
   const h=this.mem.haven||{},day=db.date()
-  if(h.visitDay===day&&h.visitAction===action&&!h.lastRest)return
-  this.commit({haven:{...h,visitAction:action,visitDay:day,lastRest:''}})
+  const care=action!=='nap'&&this.tnPatch?this.tnPatch(action):{}
+  if(!care.tender&&h.visitDay===day&&h.visitAction===action&&!h.lastRest)return
+  this.commit({haven:{...h,...care,visitAction:action,visitDay:day,lastRest:''}})
  },
  trQuiet(){
   if(!this.mem.custom||this.demoMode)return
@@ -22541,6 +22650,8 @@ const methods={
   this.game.hearthAct('idle',()=>{
    const d=this.data
    if(!d.hv||!d.hvRoom||!d.hvSeated||d.hvHidden||d.hvSheet||d.haCarry||d.gsOffering||this.gone||this.hidden||this.haRoute||d.hvMoving)return false
+   const memory=this.tnSuggest&&this.tnSuggest()
+   if(memory)return memory
    const {k,c,action}=scene(this)
    const choice=action==='nest'?k:action==='paw'||action==='bring'?'play':'touch'
    const n=d.hvKnown?d.hvName:'它',object=d.bnObjectName
@@ -22912,6 +23023,239 @@ module.exports={make,state,methods}
 
 modules["sharing"]=module.exports})();
 (()=>{let module={exports:{}};
+// The private room resolves every line and object against its original record.
+// Store references, calendar dates and action names only, never a second letter.
+const db=require('./diary.js'),letters=require('./letters.js')
+const day=()=>db.date(new Date(Date.now()))
+const id=e=>e&&e.currentTarget&&e.currentTarget.dataset.id
+const evt=id=>({currentTarget:{dataset:{id}}})
+const active=p=>!!(p.mem&&p.mem.custom&&!p.gone&&!p.readBlocked&&!p.demoMode)
+const home=m=>m.haven||{}
+const state=m=>home(m).tender||{}
+const pins=m=>Array.isArray(state(m).pins)?state(m).pins:[]
+const cat=m=>m.look&&m.look.shape===2
+const clock=()=>{const h=new Date(Date.now()).getHours();return h<5?'夜里':h<11?'早上':h<14?'中午':h<18?'下午':'晚上'}
+const dateLabel=d=>d===day()?'今天':d.slice(0,4)===day().slice(0,4)?Number(d.slice(5,7))+'月'+Number(d.slice(8))+'日':d
+function phrases(text){
+ const chunks=String(text||'').match(/[^。！？!?；;\n]+[。！？!?；;]*/g)||[]
+ const lines=[]
+ for(const part of chunks){
+  const chars=Array.from(part.trim())
+  while(chars.length){
+   let n=42
+   if(chars.length>42){
+    for(let i=41;i>=16;i--)if(/[，,、 ]/.test(chars[i])){n=i+1;break}
+   }
+   const piece=chars.splice(0,n).join('').trim()
+   if(piece)lines.push(piece)
+  }
+ }
+ return lines
+}
+// A change of text invalidates the selection, even if the sentence index still exists.
+function prune(before,after){
+ const a=pins(after)
+ if(!a.length)return
+ const old=letters.allMail(before),now=letters.allMail(after)
+ const keep=a.filter(pin=>{
+  const item=pin&&now.find(x=>x.id===pin.ref)
+  if(!item||typeof pin.line!=='number')return false
+  const previous=old.find(x=>x.id===pin.ref)
+  return (!previous||previous.text===item.text)&&!!phrases(item.text)[pin.line]
+ })
+  if(keep.length!==a.length){
+   const seen={...state(after).seen}
+   for(const pin of a)if(pin&&!keep.includes(pin))delete seen['line-'+pin.ref]
+   after.haven={...home(after),tender:{...state(after),pins:keep,seen}}
+  }
+}
+const labels={pet:'你摸摸它的那天',fetch:'你陪它滚球的那天',rest:'你们一起打盹的那天'}
+function note(m,k){
+ const j=state(m),history=j.history||{},d=day(),prior=history[k]
+ if(prior&&prior.last===d)return {}
+ const row=prior?{...prior,last:d}:{first:d,part:clock(),last:d}
+ return {tender:{...j,history:{...history,[k]:row}}}
+}
+// Match a few familiar, explicit cues locally, only on a line the owner chose.
+function response(line,kit){
+ if(/晚安|睡个好觉|睡吧|好梦/.test(line))return {act:'goodnight',after:kit?'它把脸埋进你的手心，耳尖轻轻动了两下。':'它把下巴放低，尾巴渐渐安静下来。'}
+ if(/欢迎回家|我回来啦|我回来了|到家啦/.test(line))return {act:'greet',after:kit?'听到那声招呼，它抬起脸，蹭了蹭你的手。':'听到那声招呼，它抬头望着你，尾巴一下就摇快了。'}
+ return {act:'cuddle',after:kit?'它慢慢眨了眨眼，把脸贴进你的手心。':'它用鼻尖碰了碰你的手，尾巴跟着摇了起来。'}
+}
+function choices(p){
+ const m=p.mem,h=home(m),j=state(m),name=m.name||'它',kit=cat(m),out=[]
+ const all=letters.allMail(m)
+ for(const pin of pins(m)){
+  const mail=all.find(l=>l.id===pin.ref)
+  if(!mail)continue
+  const phrase=phrases(mail.text)[pin.line]
+  if(!phrase)continue
+  out.push({id:'line-'+pin.ref,ref:pin.ref,kind:'line',since:pin.since,day:mail.day,caption:'你写给它的一句话',info:mail.hall?'纪念堂的信':'小院的信',
+   text:'「'+phrase+'」',context:'那天，你在信里这样写给它。',invite:kit?'凑过来，耳朵朝你转了转':'抬起头，像在等你说那句话',cue:'再说给它听',pose:'listenEar',...response(phrase,kit)})
+ }
+ const item=p.tnObject()
+ if(item&&j.item&&item.kind===j.item.kind){
+  const k=item.kind,b=j.item,title=item.title||({toy:'毛线球',bowl:'小饭碗',bed:'旧毯子',lead:'牵引绳'})[k]
+  const reply={toy:'把球推回去',bowl:'轻敲碗边',bed:'挨着它坐下',lead:'拿起牵引绳'}
+  const detail={toy:item.habit?'追着小球跑':'先伸出爪子试一试',bowl:item.habit?'凑过来吃两口':'低下头闻一闻',bed:item.habit?'先挨着你再躺下':'先踩一踩，才肯躺下',lead:item.habit?'紧贴着你走':'走几步就回头看你'}
+  out.push({id:'thing-'+k,kind:'thing',since:b.day,day:b.day,caption:title,info:'放在小屋里的旧物',context:'在'+title+'旁边，它会'+detail[k]+'。',text:item.note?'「'+item.note+'」':'那天，你把它放回了小屋。',
+   invite:'又凑到了那件旧物旁边',cue:reply[k],pose:'nest',act:'nest',after:({toy:'它守在球的另一头，把爪子轻轻搭上去。',bed:'它靠在熟悉的地方，身子一点点放松下来。',lead:'它碰了碰绳子，抬头望着你。',bowl:'它低下头，鼻尖在碗边停了一会儿。'})[k]})
+ }
+ for(const k of Object.keys(labels)){
+  const a=(j.history||{})[k]
+  if(!a||!a.first)continue
+  const when=dateLabel(a.first)+a.part
+  const line={pet:'你伸出手，轻轻摸了摸'+name+'。',fetch:'你把那颗小红球滚给了'+name+'。',rest:'你在沙发上坐下，陪'+name+'打了个盹。'}
+  out.push({id:k,kind:k,since:a.first,day:a.first,caption:labels[k],info:a.first===a.last?a.part+' · 私人小屋':'最近一次在'+dateLabel(a.last),context:when+'，'+line[k],
+   text:({pet:kit?'它又把额头送到你的手边。':'它往前挪了挪，把下巴放低了一点。',fetch:'那颗小红球，又停在了你们中间。',rest:'身边的那个位置，刚好够它蜷起来。'})[k],
+   invite:({pet:'又把头凑到你的掌心',fetch:'把那颗小红球推到了脚边',rest:'又挨着你，慢慢闭上了眼睛'})[k],
+   cue:({pet:'像那天一样摸摸它',fetch:'再滚一次',rest:'再陪它睡一会儿'})[k],
+   pose:({pet:'rub',fetch:'bring',rest:'nap'})[k],act:({pet:'cuddle',fetch:'fetch',rest:'nap'})[k],
+   after:({pet:kit?'它眯起眼睛，用脸颊慢慢蹭你的手。':'它轻轻歪头，又往你的手边靠了一点。',fetch:'小球滚了出去，它也跟着跑了起来。',rest:'它把头靠过来，呼吸慢慢静了。'})[k]})
+ }
+ return out
+}
+function save(p,next){return p.commit({haven:{...home(p.mem),tender:next}})}
+function available(p){
+ const d=p.data,m=p.mem
+ return active(p)&&d.hv&&d.hvRoom&&d.hvSeated&&!d.hvSheet&&!d.hvHidden&&!d.hvMoving&&!p.haRoute&&!p.hidden&&!d.haCarry&&!d.gsOffering&&!d.xInvitation&&d.hvAction!=='回来'&&
+  !state(m).paused&&home(m).snooze!==day()&&!(m.companion&&m.companion.mode===2)&&!(m.habits&&m.habits.paused)
+}
+function play(p,row){
+ if(!row||!active(p)||!p.data.hvSeated||!p.data.hvRoom)return
+ clearTimeout(p.hvFetch);p.hvPanel('tender')
+ p.setData({tnStage:true,haPause:'tnFloat',hvAction:'滚小球',tnId:row.id,tnStamp:row.day+' · '+row.info,tnContext:row.context,tnLine:row.text,tnCue:row.cue,tnAct:true,tnAgain:false,tnSource:row.kind})
+ p.game.hearthAct(row.pose)
+}
+const methods={
+ tnPatch(k){return active(this)?note(this.mem,k):{}},
+ tnPlaced(k){
+  if(!active(this))return {}
+  return {tender:{...state(this.mem),item:k?{kind:k,day:day()}:null}}
+ },
+ // One natural response to the first familiar touch on a later day.
+ tnFamiliar(){
+  if(!available(this))return
+  const j=state(this.mem),a=(j.history||{}).pet,today=day()
+  if(!a||a.last>=today||j.offered===today)return
+  return {today,line:dateLabel(a.first)+'那次也一样，'+(cat(this.mem)?'它把脸颊贴进了手心':'它把下巴轻轻搁在了你手上')}
+ },
+ tnSuggest(){
+  if(!available(this))return ''
+  const j=state(this.mem),today=day()
+  if(j.offered>=today)return ''
+  const rows=choices(this).filter(r=>r.since<today)
+  if(!rows.length)return ''
+  const seen=j.seen||{}
+  rows.sort((a,b)=>(seen[a.id]||'').localeCompare(seen[b.id]||'')||b.since.localeCompare(a.since))
+  const r=rows[0],times={}
+  for(const x of rows)if(seen[x.id])times[x.id]=seen[x.id]
+  times[r.id]=today
+  if(!save(this,{...j,offered:today,seen:times}))return ''
+  this.tnInvite=r.id
+  this.setData({xInvitation:true,hvHintText:'',xSpeech:(this.mem.name||'它')+r.invite,xReply:'重温那天'})
+  return r.pose
+ },
+ tnAccept(){
+  const selected=this.tnInvite
+  this.xDecline()
+  const row=choices(this).find(r=>r.id===selected)
+  if(row&&!state(this.mem).paused)play(this,row)
+ },
+ tnHome(){
+  if(!active(this)||!this.data.hvSeated||!this.data.hvRoom)return
+  const rows=choices(this),paused=!!state(this.mem).paused
+  this.hvPanel('tender')
+  this.setData({tnList:true,tnHead:rows.length?this.mem.name+'还记得':'想让'+this.mem.name+'记住什么？',tnEmpty:!rows.length,
+   tnRows:rows.map(r=>({id:r.id,caption:r.caption,info:dateLabel(r.day)+' · '+r.info,style:'tnSeal tn'+r.kind})),
+   tnHint:paused?'已暂停主动重温，仍可以在这里翻看。':'只在小屋里，过些日子偶尔想起。你不点开，信里的话就不会出现。',
+   tnToggle:paused?'恢复主动重温':'暂停主动重温',tnPlaced:this.data.bnPlaced?'看看它的旧物':'放一件旧物'})
+ },
+ tnPause(){
+  if(!this.data.tnList)return
+  const j=state(this.mem)
+  if(save(this,{...j,paused:!j.paused}))this.tnHome()
+ },
+ tnPick(e){
+  if(!this.data.tnList)return
+  play(this,choices(this).find(r=>r.id===id(e)))
+ },
+ tnRespond(){
+  if(!this.data.tnStage||!this.data.tnAct||this.data.tnConfirm)return
+  const row=choices(this).find(x=>x.id===this.data.tnId)
+  if(!row)return this.tnHome()
+  this.setData({tnAct:false,tnAgain:true,tnLine:row.after,tnContext:'',tnStamp:'此刻 · '+this.mem.name+'和你'})
+  this.game.hearthAct(row.act)
+  if(row.kind==='pet'||row.kind==='fetch')this.trRecord(row.kind)
+  if(row.kind==='rest'){
+   const changed=this.tnPatch('rest')
+   if(changed.tender)save(this,changed.tender)
+  }
+ },
+ tnRemove(){
+  if(!this.data.tnStage||!this.data.tnAct)return
+  if(!this.data.tnConfirm)return this.setData({tnConfirm:true,tnConfirmText:this.data.tnSource==='line'?'取下这句话？原信仍留在信封里。':this.data.tnSource==='thing'?'取下这段回忆？旧物仍留在小屋里。':'取下这段回忆？以后再一起做这件事，会从那天重新记起。'})
+  const r=choices(this).find(x=>x.id===this.data.tnId)
+  if(!r)return this.tnHome()
+  const j={...state(this.mem)}
+  if(r.kind==='line')j.pins=pins(this.mem).filter(a=>a.ref!==r.ref)
+  else if(r.kind==='thing')j.item=null
+  else{j.history={...j.history};delete j.history[r.kind]}
+  j.seen={...j.seen};delete j.seen[r.id]
+  if(save(this,j)){this.tnHome();this.hvHint('已从「它记得」里取下')}
+ },
+ tnSoothe(){
+  if(!this.data.tnList)return
+  this.hvClose();this.hvActionTap(evt('pet'))
+  const a=(state(this.mem).history||{}).pet
+  if(a&&a.last===day())this.hvHint('这次摸摸，留在了「它记得」里')
+ },
+ tnCompose(){
+  if(!this.data.tnList||!active(this))return
+  this.hvMailTap()
+  this.setData({tnWriting:true})
+ },
+ tnLetter(){
+  const ref=this.hvRemoveMode
+  if(!active(this)||!this.data.hvInfo)return
+  const mail=letters.allMail(this.mem).find(r=>r.id===ref)
+  if(!mail)return
+  if(!phrases(mail.text).length)return this.hvHint('这封信已收好，还没有可以选的句子')
+  const selected=pins(this.mem).find(a=>a.ref===ref)
+  this.hvPanel('tender')
+  this.setData({tnPicker:true,tnRef:ref,tnHasPin:!!selected,tnOptions:phrases(mail.text).map((text,i)=>({id:String(i),text,style:selected&&selected.line===i?'tnOption tnChosen':'tnOption'}))})
+ },
+ tnSelect(e){
+  if(!active(this)||!this.data.tnPicker)return
+  const ref=this.data.tnRef,line=id(e)
+  const mail=letters.allMail(this.mem).find(r=>r.id===ref)
+  if(!mail)return this.hvClose()
+  const list=pins(this.mem).filter(a=>a.ref!==ref)
+  if(line!=='off'){
+   if(!phrases(mail.text)[Number(line)])return
+   if(list.length>=6)return this.hvHint('已经选了六封信，可以先取下一句')
+   list.unshift({ref,line:Number(line),since:day()})
+  }
+  const j=state(this.mem),seen={...j.seen};delete seen['line-'+ref]
+  if(!save(this,{...j,pins:list,seen}))return
+  if(line!=='off'&&this.data.hvRoom&&this.data.hvSeated&&!this.mailDraft){
+   const row=choices(this).find(x=>x.ref===ref)
+   if(row)return play(this,row)
+  }
+  this.hvRead(evt(ref))
+  this.hvHint(line==='off'?'已经取下，原信还在':'选好了，在私人小屋的「它记得」里重温')
+ },
+ tnBack(){
+  if(this.data.tnConfirm)return this.setData({tnConfirm:false})
+  if(this.data.tnPicker)return this.hvRead(evt(this.data.tnRef))
+  if(this.data.tnStage)return this.tnHome()
+  this.hvClose()
+ }
+}
+module.exports={methods,note,choices,prune,phrases}
+
+modules["tender"]=module.exports})();
+(()=>{let module={exports:{}};
 // Personal memories stay in the diary. Flowers and stars hold references only.
 // Family contributions are fetched again on each entry and never copied here.
 const annual=require('./anniversary.js')
@@ -23278,9 +23622,10 @@ module.exports={
   this.hvQuiet()
  },
  xArm(){this.dpArm()},
- xDecline(e){if(e&&e.currentTarget&&this.data.xInvitation)this.dpTrace('stay');this.setData({xInvitation:false,xSpeech:''});if(this.game)this.game.hearthAct('settle')},
+ xDecline(e){const memory=this.tnInvite;this.tnInvite='';if(!memory&&e&&e.currentTarget&&this.data.xInvitation)this.dpTrace('stay');this.setData({xInvitation:false,xSpeech:''});if(this.game)this.game.hearthAct('settle')},
  xYes(){
   if(!this.data.xInvitation)return
+  if(this.tnInvite)return this.tnAccept()
   const choice=this.xChoice;this.xDecline()
   if(!this.demoMode)this.hvKeep({lastInvite:choice,inviteDay:db.date()})
   if(!['toy','bowl'].includes(choice))this.dpTrace(choice==='play'?'play':choice==='lead'?'walk':this.dpPose==='blink'?'slow':'hug')
@@ -23335,6 +23680,7 @@ function itemFields(m,o){
 }
 module.exports={
  bnCurrent(){return current(this.mem)},
+ tnObject(){const k=current(this.mem);return k?get(this.mem,k):null},
  bnRefresh(){
   if(this.familyShelf&&this.data.hv)this.familyShelf()
   const m=this.mem,h=m.haven||{},k=current(m),o=k&&get(m,k),s=o&&album(m).find(s=>s.id===o.story)
@@ -23460,7 +23806,7 @@ module.exports={
   if(!this.data.bnItem)return
   const {kind,habit,temp,...o}=this.bnDraft(),r=yard.layout(this.mem.room),h=this.mem.haven||{}
   o.title=o.title.trim();o.note=o.note.trim()
-  const changes={object:kind,lastInvite:'',inviteDay:'',manners:{...h.manners,[kind]:habit}}
+  const changes={...this.tnPlaced(kind),object:kind,lastInvite:'',inviteDay:'',manners:{...h.manners,[kind]:habit}}
   const patch=kind==='lead'?{}:{room:r}
   let src=''
   if(temp){
@@ -23474,7 +23820,7 @@ module.exports={
   if(!this.hvKeep(changes,patch)){if(src&&!this.demoMode)db.release(this.mem,[src]);return failed(this)}
   this.bnObjects()
  },
- bnPutAway(){if(this.hvKeep({object:'off'}))this.hvClose();else failed(this)},
+ bnPutAway(){if(this.hvKeep({...this.tnPlaced(''),object:'off'}))this.hvClose();else failed(this)},
  bnPlay(){
   if(this.data.xInvitation)this.xDecline()
   if(!this.data.hvSeated)return
@@ -23511,7 +23857,7 @@ const pictures=["data:image/jpeg;base64,/9j//gAQTGF2YzYxLjE5LjEwMAD/2wBDAAgKCgsK
 const asset={grove:3,lane:3,hill:3,map:0,hall:1,room:2,bridge:3}
 const copy={grove:'回忆花园',lane:'风铃街',hill:'星空山丘',map:'我的家园',hall:'思念花园',room:'私人小屋',bridge:'风铃桥'}
 const id=e=>e.currentTarget.dataset.id
-const blank={hvParcel:false,hvPals:false,hvLivePanel:false,...require("./town-live.js").tlClear,hvDeep:false,...require("./deep.js").dpClear,hvJourney:false,...require("./outing6.js").xClear,hvBond:false,bnChoosing:false,bnType:"",bnHue:0,bnLink:"",bnHabit:0,bnWays:[],bnErr:"",bn:false,bnVisit:false,bnJournal:false,bnDay:false,bnItem:false,bnThing:false,bnObject:false,bnRemove:false,bnSetup:false,bnDetail:false,bnText:'',bnTitle:'',bnRows:[],bnPhoto:'',bnDays:[],bnItems:[],bnDate:'',bnDayName:'',bnNote:'',bnSource:'',bnStar:'',bnAnswer:'',bnUnread:false,bnPose:'',bnStamp:'',bnLabel:'',hvManage:false,hvEditingStory:false,hvDraftConfirm:false,trForFine:false,trNormalJoin:true,trSubmit:'和它在一起',trPhoto:'',trCue:'',trSwatches:[],vaPanel:false,vaKey:'',vaCode:'',haPause:'',haRehang:false,haPicker:false,haFocus:false,haNote:'',haRest:false,haStudio:false,haConfirm:false,haSaving:false,haUndo:false,haChoices:[],haBroken:false,hvSheet:false,hvJoin:false,hvFrame:false,hvMail:false,hvBook:false,hvSettings:false,hvDelete:false,hvChoice:false,hvRows:[],hvStory:false,hvInfo:false,hvLarge:false,hvFull:'',hvCaption:'',hvEditing:'',hvWrite:'',hvField:'',hvNote:'',hvTitle:''}
+const blank={hvTender:false,tnList:false,tnWriting:false,tnStage:false,tnConfirm:false,tnPicker:false,tnAct:false,tnAgain:false,tnOptions:[],tnRows:[],tnLine:'',tnContext:'',tnRef:'',tnId:'',tnStamp:'',tnCanPin:false,hvParcel:false,hvPals:false,hvLivePanel:false,...require("./town-live.js").tlClear,hvDeep:false,...require("./deep.js").dpClear,hvJourney:false,...require("./outing6.js").xClear,hvBond:false,bnChoosing:false,bnType:"",bnHue:0,bnLink:"",bnHabit:0,bnWays:[],bnErr:"",bn:false,bnVisit:false,bnJournal:false,bnDay:false,bnItem:false,bnThing:false,bnObject:false,bnRemove:false,bnSetup:false,bnDetail:false,bnText:'',bnTitle:'',bnRows:[],bnPhoto:'',bnDays:[],bnItems:[],bnDate:'',bnDayName:'',bnNote:'',bnSource:'',bnStar:'',bnAnswer:'',bnUnread:false,bnPose:'',bnStamp:'',bnLabel:'',hvManage:false,hvEditingStory:false,hvDraftConfirm:false,trForFine:false,trNormalJoin:true,trSubmit:'和它在一起',trPhoto:'',trCue:'',trSwatches:[],vaPanel:false,vaKey:'',vaCode:'',haPause:'',haRehang:false,haPicker:false,haFocus:false,haNote:'',haRest:false,haStudio:false,haConfirm:false,haSaving:false,haUndo:false,haChoices:[],haBroken:false,hvSheet:false,hvJoin:false,hvFrame:false,hvMail:false,hvBook:false,hvSettings:false,hvDelete:false,hvChoice:false,hvRows:[],hvStory:false,hvInfo:false,hvLarge:false,hvFull:'',hvCaption:'',hvEditing:'',hvWrite:'',hvField:'',hvNote:'',hvTitle:''}
 const letters=()=>require('./letters.js')
 const notes=m=>letters().allMail(m)
 const identity=m=>m.custom?m.name:(m.haven||{}).name||''
@@ -23555,7 +23901,7 @@ module.exports={
   this.hvTimer=setTimeout(()=>{if(!this.gone)this.setData({hvHintText:''})},2080)
  },
  hvShow(where,live=false){
-  this.plFilm=null;this.gsWalk=null;this.gsShown=''
+  this.tnInvite='';this.plFilm=null;this.gsWalk=null;this.gsShown=''
   if(this.tlState||this.data.tlSheet||this.data.csActive)this.tlExit()
   this.xRequest=(this.xRequest||0)+1;this.xHop=(this.xHop||0)+1
   this.bnPending=null;this.bnMailParent=false;this.mailDraft='';this.hvSeq++;clearTimeout(this.hvTimer);clearTimeout(this.hvFetch)
@@ -23621,6 +23967,7 @@ module.exports={
   const d=this.data
   if(!d.hvSheet)return
   if(d.hvDraftConfirm){this.setData({hvDraftConfirm:false});return}
+  if(d.hvTender)return this.tnBack()
   if(d.tlSheet)return this.tlBack()
   if(d.dp)return this.dpBack()
   if(d.xp)return this.xBack()
@@ -23662,7 +24009,9 @@ module.exports={
    return
   }
   this.bnPending=null;this.bnMailParent=false
-  if(this.data.hvJoin){this.trDraftPhoto='';this.trColors=[]}if(this.data.vaPanel)this.vaClear();if(this.data.haStudio){this.haCancel();return}this.hvSeq++;if(this.data.haRest)this.setData({hvVisible:true});this.setData(blank);if(this.gsWelcome)this.gsWelcome()},
+  if(this.data.hvJoin){this.trDraftPhoto='';this.trColors=[]}if(this.data.vaPanel)this.vaClear();if(this.data.haStudio){this.haCancel();return}this.hvSeq++;if(this.data.haRest)this.setData({hvVisible:true});const arm=this.data.hvParcel||this.data.hvTender
+  this.setData(blank);if(this.gsWelcome)this.gsWelcome()
+  if(arm&&this.data.hvSeated&&!this.data.hvHidden&&!this.data.gsOffering&&this.game)this.xArm()},
  hvQuiet(){if(this.data.xOutdoor&&!this.data.xWatching)this.xStop();if(this.data.xInvitation)this.xDecline();if(this.data.haStudio)return;const hidden=!this.data.hvHidden;this.setData({hvHidden:hidden,hvVisible:!hidden,hvHintText:''});if(!hidden&&this.gsWelcome)this.gsWelcome()},
  hvJoin(keep){
   if(keep!==true&&this.data.hvRoom)this.hvDestination='room'
@@ -23758,7 +24107,11 @@ module.exports={
    else{this.setData({hvAction:'回来'});clearTimeout(this.hvFetch);this.hvFetch=setTimeout(()=>{if(!this.gone){this.setData({hvAction:'滚小球'});if(this.gsWelcome)this.gsWelcome()}},4400)}
   }
   if(what==='pet'){clearTimeout(this.hvFetch);this.setData({hvAction:'滚小球'})}
-  this.trRecord(what);this.game.hearthAct(what)
+  const familiar=what==='pet'&&this.tnFamiliar&&this.tnFamiliar()
+  this.trRecord(what)
+  if(familiar&&this.mem.haven.tender.history.pet.last===familiar.today){
+   this.game.hearthAct('cuddle');this.hvHint(familiar.line)
+  }else this.game.hearthAct(what)
  },
  hvLight(){if(this.data.hvLamp&&this.bnVisit)return this.bnVisit();if(this.hvKeep({light:!this.data.hvLamp}))this.hvHint(this.data.hvLamp?'给它留一盏暖灯':'灯已轻轻熄灭')},
  hvOffer(){if(this.data.hvFlower&&this.bnVisit)return this.bnVisit();if(this.hvKeep({flower:!this.data.hvFlower}))this.hvHint(this.data.hvFlower?'把一朵雏菊放在信上':'把花轻轻收好')},
@@ -23859,12 +24212,19 @@ module.exports={
   if(!this.data.hvMail)return
   const text=this.data.hvWrite.trim()
   if(!text){this.hvHint('写一句想说的话吧');return}
-  if(this.hvKeep({notes:[{id:'l'+Date.now(),day:db.date(),text,to:identity(this.mem)||'你'},...((this.mem.haven||{}).notes||[])]})){this.hvMailTap();this.hvHint(this.demoMode?'这封信只在本次试住里':'信已收好，只留在本机')}
+  const ref='l'+Date.now(),choose=this.data.tnWriting
+  if(!this.hvKeep({notes:[{id:ref,day:db.date(),text,to:identity(this.mem)||'你'},...((this.mem.haven||{}).notes||[])]}))return
+  this.hvMailTap()
+  if(choose){
+   this.hvRead({currentTarget:{dataset:{id:'hall/'+ref}}})
+   return this.tnLetter()
+  }
+  this.hvHint(this.demoMode?'这封信只在本次试住里':'信已收好，只留在本机')
  },
  hvRead(e){
   const n=notes(this.mem).find(n=>n.id===id(e));if(!n)return
   if(this.data.hvMail)this.mailDraft=this.data.hvWrite
-  this.hvRemoveMode=n.id;this.hvPanel('info');this.setData({hvTitle:n.day+'　给'+(n.name||identity(this.mem)||'你'),hvNote:n.text,
+  this.hvRemoveMode=n.id;this.hvPanel('info');this.setData({tnCanPin:!!this.mem.custom&&!this.demoMode,tnPinLabel:(((this.mem.haven||{}).tender||{}).pins||[]).some(a=>a.ref===n.id)?'换一句或取下':'选一句让它记住',hvTitle:n.day+'　给'+(n.name||identity(this.mem)||'你'),hvNote:n.text,
    bnSource:n.hall?'纪念堂 · 私人留信':'小院 · 私人信件',bnStar:n.star?'已珍藏 ♥':'珍藏',bnAnswer:n.read&&n.reply||'',bnUnread:!n.read,bnPose:n.read&&n.mode===1&&n.pose||''})
  },
  bnMailAction(e){
@@ -23960,7 +24320,7 @@ const likeness=require('../../likeness.js')
 const navigation=require('../../navigation.js')
 const arrival=require('../../arrival.js')
 const letters=require('../../letters.js')
-Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),require('../../deep.js'),require('../../outing6.js'),require('../../playmates.js').methods,require('../../sharing.js').methods,require('../../bond.js'),require('../../nav-touch.js'),require("../../home-thread.js"),require("../../vault.js"),require("../../shop.js"),require("../../ornaments.js"),require("../../homecoming.js"),require("../../haven.js"),book,likeness.methods,navigation.methods,arrival.methods,letters.methods,seasons.methods,companion.methods,yard.methods,daily.methods,anniversary.methods,family.methods,studio.methods,ritual.methods,nature.methods,require('../../recognition.js').methods,require('../../reunion.js').methods,require('../../yesterday.js').methods,require('../../away.js').methods,require('../../feelings.js').methods,require('../../habits.js').methods,require('../../recall.js').methods,require('../../together.js').methods,require('../../surprises.js').methods,require('../../homelife.js').methods,require('../../greeting.js').methods,require('../../beside.js').methods,require('../../parting.js').methods,require('../../firstvisit.js').methods,require('../../familiar.js').methods,sound.methods,{
+Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),require('../../deep.js'),require('../../outing6.js'),require('../../playmates.js').methods,require('../../sharing.js').methods,require('../../tender.js').methods,require('../../bond.js'),require('../../nav-touch.js'),require("../../home-thread.js"),require("../../vault.js"),require("../../shop.js"),require("../../ornaments.js"),require("../../homecoming.js"),require("../../haven.js"),book,likeness.methods,navigation.methods,arrival.methods,letters.methods,seasons.methods,companion.methods,yard.methods,daily.methods,anniversary.methods,family.methods,studio.methods,ritual.methods,nature.methods,require('../../recognition.js').methods,require('../../reunion.js').methods,require('../../yesterday.js').methods,require('../../away.js').methods,require('../../feelings.js').methods,require('../../habits.js').methods,require('../../recall.js').methods,require('../../together.js').methods,require('../../surprises.js').methods,require('../../homelife.js').methods,require('../../greeting.js').methods,require('../../beside.js').methods,require('../../parting.js').methods,require('../../firstvisit.js').methods,require('../../familiar.js').methods,sound.methods,{
  data:{trBack:'返回小院',familyBadge:'家人信箱',top:16,below:64,loading:'风铃响了…',modal:false,kx:0,ky:0,padClass:'sleep',a:-99,b:0,c:-99,d:0,showPal:false,status:'抛球',heart:false,veil:false,error:'',msg:''},
  onLoad(options={}){
   family.methods.onLoad.call(this,options)
@@ -24071,7 +24431,7 @@ Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),req
   if(this.data.xOutdoor&&this.data.hv)this.xFamilyRefresh()
   if(this.data.hv&&this.left&&!this.data.hvSheet&&!this.data.sp&&!this.data.haStudio&&db.date(new Date(this.left))!==db.date()){
    if(this.data.hvMap)this.haRefresh()
-   else if(this.data.hvRoom&&this.hvLive&&this.data.hvSeated&&!this.data.hvHidden)this.trGreet()
+   else if(this.data.hvRoom&&this.hvLive&&this.data.hvSeated&&!this.data.hvHidden){this.trGreet();this.xArm()}
   }
   if(this.data.normal&&this.data.home&&!this.data.nvClear&&this.game&&this.left&&Date.now()-this.left>60000&&!this.data.modal&&!this.round){this.last=this.mem.last;this.routeTo('yard',true);this.bsDone=false;this.gtBegin(this.left)}
   else this.checkDay()
@@ -24115,6 +24475,7 @@ Page(Object.assign({},require('../../town-live.js'),require('../../duet.js'),req
    if(kept.length!==out.kept.length)updated.haven={...updated.haven,outside:{...out,kept}}
    }
   }
+  if((patch.haven||patch.post)&&updated.haven&&updated.haven.tender)require('../../tender.js').prune(this.mem,updated)
   try{if(!this.demoMode||personal)db.write(updated);this.mem=updated;return true}
   catch(e){this.message(e.message==='STALE_VISIT'?'其他页面已更新档案，本次未保存。请复制未保存的文字后重新打开。':'本机保存失败，原记录未改动。请检查存储空间。');return false}
  },
@@ -24927,7 +25288,7 @@ function installMobile(){
   if(!Object.values(page.audioLevels).some(Boolean))notify('请先在小院的声音设置里选择音量。')
  }
  get('Share').onclick=async()=>{
-  const url=location.origin+location.pathname+'?v=giving1'
+  const url=location.origin+location.pathname+'?v=tender1'
   notify('可用微信右上角转发，也可以长按复制网址。')
   link.value=url;link.hidden=false
   if(navigator.share){
